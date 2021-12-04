@@ -9,7 +9,7 @@ ControllerService is an open-source solution which provides gyroscope and accele
 ### Community Resources
 
 * [Official Community Discord server](https://discord.gg/cKaZ5SX8kx) ![Shield](https://img.shields.io/discord/717181357109018694)
-* [Game Replays](https://www.gamereplays.org/openra/)
+* [[Game Replays]]
 
 ## Guides
 Learn how to take advantage of Controller Service on all your favorite gaming platforms.
