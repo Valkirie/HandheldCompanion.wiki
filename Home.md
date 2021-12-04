@@ -1,0 +1,20 @@
+# Welcome to the ControllerService project.
+
+ControllerService is an open-source solution which provides gyroscope and accelerometer support to the AYA NEO 2020 and 2021 models through a virtual DualShock 4 controller. If the service is enabled, embedded controller will be cloaked to applications outside the whitelist. If the service is disabled, embedded controller will be uncloaked and virtual DualShock 4 controller disabled. Controller Service relies on ViGEmBus driver and ViGEmClient libraries as well as HidHide kernel-mode filter driver. Therefore, we strongly encourage you in donating to Nefarius via PayPal for continued maintenance and development.
+
+* **[[FAQ]]** - Frequently Asked Questions
+* [[Installation]]
+* [[Settings]]
+
+### Community Resources
+
+* [Official Community Discord server](https://discord.gg/cKaZ5SX8kx) ![Shield](https://img.shields.io/discord/717181357109018694)
+* [Game Replays](https://www.gamereplays.org/openra/)
+
+## Guides
+Learn how to take advantage of Controller Service on all your favorite gaming platforms.
+
+* [[Playing on Steam]] - Setup gyroscope control on Steam
+* [[Playing on Dolphin]] - Setup gyroscope and accelerometer support on Dolphin
+* [[Playing on Yuzu]] - Setup gyroscope and accelerometer support on Yuzu
+* [[Playing on Cemu]] - Setup gyroscope and accelerometer support on Cemu
