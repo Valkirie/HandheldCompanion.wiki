@@ -1,0 +1,14 @@
+**Players**
+* [[FAQ]] ❓ 
+* [[Installation]] 📦 
+* [[Settings]] 🔧 
+
+**Community**
+* [Discord](https://discord.gg/cKaZ5SX8kx)
+* [[Game Replays]] 🎥 
+
+**Guides**
+* [[Playing on Steam]] 🎮 
+* [[Playing on Dolphin]] 🐬 
+* [[Playing on Yuzu]] 🍋  
+* [[Playing on Cemu]] 🎮 
