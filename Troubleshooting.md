@@ -1,5 +1,5 @@
 Table of content:
-- [Certain buttons are greyed out, I can't apply changes through the Helper?](#certain-buttons-are-greyed-out-I-can-t-apply-changes-through-the-Helper)
+- [Certain buttons are greyed out, I can't apply changes through the Helper?](#certain-buttons-are-greyed-out-i-cant-apply-changes-through-the-helper)
 - [I uninstalled controller service from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-controller-service-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
 - [Double input effects within Steam](#double-input-effects-within-steam)
 
