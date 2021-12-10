@@ -1,4 +1,7 @@
-## Certain buttons are greyed out, I can't apply changes through the GUI?
+Table of content:
+- [Certain buttons are greyed out, I can't apply changes through the Helper?](#certain-buttons-are-greyed-out-I-can-t-apply-changes-through-the-Helper)
+
+## Certain buttons are greyed out, I can't apply changes through the Helper?
 
 Run the GUI with administrator rights. The GUI works both with and without admin rights, to enact changes within the service, admin rights are required.
 
