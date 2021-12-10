@@ -2,6 +2,7 @@
 * [[FAQ]] ❓ 
 * [[Installation]] 📦 
 * [[Settings]] 🔧 
+* [[Troubleshooting]] 
 
 **Community**
 * [Discord](https://discord.gg/cKaZ5SX8kx)
