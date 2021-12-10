@@ -17,3 +17,10 @@ The new installation process can be run with an existing running installation wi
 - If the service is currently running, the installation with note this and request to stop the process gracefully before proceeding.
 - Existing profiles will remain unchanged, new profiles might be added.
 
+## Uninstall
+
+Follow below instructions to properly remove Controller Service from your device.
+
+- Stop the service. In the Controller Service GUI, on the Settings tab, press the "Stop Service" button. 
+- Delete service. In the Controller Service GUI, on the Settings tab, press the "Delete Service" button. 
+- Uninstall the application. Open "Add or remove program" through the Windows start menu, find Controller Service in the list of applications, select the Controller Service application and select "Uninstall". Follow the dialogue until completion.
