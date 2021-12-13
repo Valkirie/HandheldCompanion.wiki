@@ -33,14 +33,16 @@ UDP Server
 - Port field, port of the UDP server
 - Apply button, required to be pressed to immediately apply changes made to the UDP server settings.
 
-Controller Service
-- Service status
--- Install Service
--- Start Service
--- Delete Service
--- Stop Service
-- Startup type
--- Automatic
--- Other
+Controller Service, Service Status
+- Install Service
+- Start Service
+- Delete Service
+- Stop Service
+Controller Service, Startup type
+- Boot
+- System
+- Automatic
+- Manual
+- Disabled
 
 Todo
