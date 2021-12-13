@@ -20,6 +20,27 @@ General description
 
 ![Controller Service Settings Tab](https://user-images.githubusercontent.com/934757/145805420-288f091f-0a58-45fc-aaee-cb2f1ec5c730.png)
 
-General description
+The Settings tab allows for configuring the Helper interaction behavior and handling the Controller Service.
 
-- Option explained
+Interface
+- Run at startup, tick to have the Controller Helper application start on Windows boot.
+- Start Minimized, tick to have the Controller Helper application start minimized in the system tray.
+- Close minimizes, tick to have the Controller Helper application minimize to the system tray when closing the window using the X button.
+
+UDP Server
+- Enable, tick to have the UDP server enabled, required for communicating with various applications.
+- IP Address field, IP address of the UDP server
+- Port field, port of the UDP server
+- Apply button, required to be pressed to immediately apply changes made to the UDP server settings.
+
+Controller Service
+- Service status
+-- Install Service
+-- Start Service
+-- Delete Service
+-- Stop Service
+- Startup type
+-- Automatic
+-- Other
+
+Todo
