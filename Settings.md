@@ -39,10 +39,8 @@ Controller Service, Service Status
 - Delete Service
 - Stop Service
 Controller Service, Startup type
-- Boot
-- System
-- Automatic
-- Manual
+- Boot, ?
+- System, ?
+- Automatic, ?
+- Manual, ?
 - Disabled
-
-Todo
