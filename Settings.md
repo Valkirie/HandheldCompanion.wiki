@@ -11,7 +11,7 @@ The devices tab.
 Xinput Details
 - Instance ID, ?
 - Product ID?
-- Device cloak, de
+- Device cloak, selection drop down, ?
 - Device cloak, uncloak on close check box.
 
 Device Details
@@ -29,7 +29,7 @@ HID Details
 
 ![Controller Helper Profiles Tab](https://user-images.githubusercontent.com/934757/145805405-a1809c49-0eeb-4108-96da-022403509156.png)
 
-General description
+Profiles tab, application specific settings, related to the .exe filename.
 
 - Option explained
 
