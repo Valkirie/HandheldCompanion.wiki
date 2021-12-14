@@ -5,6 +5,13 @@ Table of content:
 - [I uninstalled controller service from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-controller-service-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
 - [Double input effects within Steam](#double-input-effects-within-steam)
 
+## I can't get my "Non-Steam" games to receive inputs
+If your **Non-Steam games** that you've added to your **Steam Library** are not responding to gamepad inputs, follow the steps.
+* Turn off Steam.
+* Right click on your Steam desktop icon.
+* Click on Properties.
+* On Compatibility tab, check **Run the program as an administrator**.
+
 ## Certain buttons are greyed out, I can't apply changes through the Helper?
 
 Run the Helper with administrator rights. The Helper works both with and without admin rights, to enact changes within the service, admin rights are required.
