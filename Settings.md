@@ -31,7 +31,25 @@ HID Details
 
 Profiles tab, application specific settings, related to the .exe filename.
 
-- Option explained
+- Profiles, list of applications for which the ControllerService can be used and options can be set respectively. The application comes preloaded with several popular profiles.
+- Profiles, Create new profile. 
+
+Profile Details
+- Name, desired (human) recognizable name of the profile.
+- Path, application name for which the profile is applicable.
+- Delete profile, remove the profile from your system
+- Apply, apply made changes immediately, applicable for all settings on the profile page and allows for live adjustment in game.
+
+Profile Options
+- Whitelisted, can access physical controller checkbox, ?
+- Use Wrapper, translates XInput call to DirectInput calls checkbox, ?
+
+6-axis Options
+- Gyrometer Multiplier, ?
+- Accelerometer Multiplier, ?
+- Gyro Steering Axis, ?
+- Invert Horizontal Axis, ?
+- Invert Vertical Axis, ?
 
 ## Settings
 
