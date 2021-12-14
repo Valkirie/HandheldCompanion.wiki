@@ -1,8 +1,7 @@
 **Players**
 * [[FAQ]] ❓ 
 * [[Installation]] 📦 
-* [[Settings]] 🔧 
-* [[Troubleshooting]] 
+* [[Settings]] 🔧
 
 **Community**
 * [Discord](https://discord.gg/cKaZ5SX8kx)
