@@ -4,9 +4,26 @@ Controller Service features a Helper GUI with several tabs featuring different s
 
 ![Controller Helper Devices Tab](https://user-images.githubusercontent.com/934757/145805359-8ee675db-2eb6-4e9d-8c42-10adbe030715.png)
 
-General description
+The devices tab.
 
-- Option explained
+- Xinput Devices, list of (physical) controller inputs that are emulated.
+
+Xinput Details
+- Instance ID, ?
+- Product ID?
+- Device cloak, de
+- Device cloak, uncloak on close check box.
+
+Device Details
+- Gyrometer detected, ?
+- Accelerometer detected, ?
+- Touchpad, send inputs, ?
+
+HID Details
+
+- HID device mode, drop down selection, ?
+- Output rate control, ?
+- Vibration strength, ?
 
 ## Profiles
 
