@@ -1,5 +1,22 @@
 Let's learn how to configure your PS4 controller with Steam properly.
 
+## Enabling Steam Overlay on Non-Steam Games
+While Steam Overlay is not guaranteed to work for all Non-Steam Games, most games should work. This should include games such as Minecraft and Overwatch, to throw a few popular names out there.
+
+To use Steam Overlay in a Non-Steam game, you must add that game into your Games Library and launch it there. This method is assuming you're not using the "Big Picture Mode".
+* Click the "Games" tab on the top-left side of your Steam Client.
+* Then click the last option "Add a Non-Steam Game to My Library"
+* Select the games you want to add. If it's not shown on the list, click "browse" and search for it.
+* Click "add selected programs" to add them into your Steam Game Library.
+
+If for some reason Steam Overlay does not appear, follow these steps to check if it is enabled.
+* Click the "Steam" tab on the top-left side of your Steam Client.
+* Click the "Settings" option.
+* When the pop-up appears, click the "In-Game" section.
+* If the "Enable the Steam Overlay while in-game" box is unmarked, check it.
+
+Somehow if your Steam Overlay still isn't usable, restart your Steam Client as administrator and try again.
+
 ## How to Connect Your Virtual DS4 Controller to Steam
 Before you start using your PS4 controller with Steam, there are some preliminary actions you should take, including making sure you have the latest version of the Steam client. Follow these steps:
 
