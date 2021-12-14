@@ -6,7 +6,7 @@ Common questions:
 - [What is the best way to use my controller in games/emulators?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-the-best-way-to-use-my-controller-in-gamesemulators)
 
 Troubleshooting:
-- [I can't get my "Non-Steam" games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-non-steam-games-to-receive-inputs)
+- [I can't get my games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-application-to-receive-inputs)
 - [Certain buttons are greyed out, I can't apply changes through the Helper?](#certain-buttons-are-greyed-out-i-cant-apply-changes-through-the-helper)
 - [I uninstalled controller service from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-controller-service-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
 - [Double input effects within Steam](#double-input-effects-within-steam)
@@ -24,12 +24,19 @@ You need to verify which **Input API** is supported in whatever you are using an
 ![](https://am4pap001files.storage.live.com/y4ma8SQqCHyFut60NH15Li6FuLgeWmHzDL2Ku2jd7eSZVzgp-9OwlGZ5nj-XSRF3oEWFDw2am9nfPrAt6Xy7CRNOnPfGvxvKj9679RSmV049mmma2QesrlPJsmmDSCiVvzhQdkQUW4ETCHNxY_YncSeMyzjbJW5rQwQ7ncr6ZgaAK2_8FXI6-MKTJ0c15Di1MrL?width=800&height=248&cropmode=none)
 
 # Troubleshooting
-## I can't get my "Non-Steam" games to receive inputs
-If your **Non-Steam games** that you've added to your **Steam Library** are not responding to gamepad inputs, follow the steps.
-* Turn off Steam.
-* Right click on your Steam desktop icon.
-* Click on Properties.
-* On Compatibility tab, check **Run the program as an administrator**.
+## I can't get my application to receive inputs
+Not all modern games natively support DS4 controllers. None of them natively support motion control. To address that issue, you have a few options.
+
+### Application is a game
+* To get **generic compatibility**, follow the [Application is not a game guide](https://github.com/Valkirie/ControllerService/wiki/FAQ#application-is-not-a-game).
+* To get **extended compatibility** (including motion control), add your game to Steam and follow our [Playing on Steam guide](https://github.com/Valkirie/ControllerService/wiki/Playing-on-Steam).
+
+### Application is not a game
+You'll need to create a specific application profile through Controller Helper. Do as follow.
+* Start Controller Helper.
+* Profiles > Create new profile.
+* Select the executable of your targeted application.
+* Tick either **Whitelisted** or **Use Wrapper**.
 
 ## Certain buttons are greyed out, I can't apply changes through the Helper?
 
