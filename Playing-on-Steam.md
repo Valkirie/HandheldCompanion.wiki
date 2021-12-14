@@ -1,6 +1,6 @@
 Let's learn how to configure your PS4 controller with Steam properly.
 
-### How to Connect Your Virtual DS4 Controller to Steam
+## How to Connect Your Virtual DS4 Controller to Steam
 Before you start using your PS4 controller with Steam, there are some preliminary actions you should take, including making sure you have the latest version of the Steam client. Follow these steps:
 
 1. Launch **Steam** on your PC.
@@ -17,7 +17,7 @@ Before you start using your PS4 controller with Steam, there are some preliminar
 > If Steam isn't detecting your controller, double-check that **Controller Service** is properly running.
 > If Steam still display the embedded controller, uncheck the box **Xbox Configuration Support** or at least uncheck **Xbox Extended Feature Support** and restart Steam.
 
-### How to Configure In-Game Controls (Gamepad Inputs)
+## How to Configure In-Game Controls (Gamepad Inputs)
 You should now be able to play most Steam games with your Virtual DS4 controller, but you can further customize how your controller works for specific games. Indeed, this step may be necessary for games that primarily rely on **keyboard and mouse inputs**.
 
 To edit in-game controller settings, select **View > Big Picture Mode** or press the **Guide** button on your device.
@@ -37,7 +37,7 @@ Select **Manage Game > Controller Configuration**. From the configuration screen
 
 From here, you can either start mapping buttons to your needs or use **Browse Configs** to pull a pre-configured configuration from Steam. We recommend to set your gyroscope to **Mouse Like Joystick**.
 
-### How to Configure In-Game Controls (Keyboard and Mouse Inputs)
+## How to Configure In-Game Controls (Keyboard and Mouse Inputs)
 As stated above, a few games were built with **keyboard and mouse inputs** in mind. Don't worry too much here, you can also map your Virtual DS4 Controller to send keyboard and mouse inputs.
 
 ![](https://am4pap001files.storage.live.com/y4mufLzhVIjppKrUu4-QnWDnxkT2LYWAplL5blXneT0cpgL_5N3-uqdfj95Z6nlEinHAVDfGj__ayb3osEy38sPGdkkIiXfNgbH1PXi-uR5kb-WgfNJvxYxLgLnxNq9bg5vIGcahYi-Tu2vD5MLdRHbHxkMuuyZONGD7VZjxNtrCdI0EW4NRKOtOBv591dJ95A3?width=2560&height=1440&cropmode=none)
