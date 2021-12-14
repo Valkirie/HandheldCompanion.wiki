@@ -1,10 +1,14 @@
 # Frequently Asked Questions
 
 Table of content:
+- [What is Controller Service?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-controller-service)
 - [I can't get my "Non-Steam" games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-non-steam-games-to-receive-inputs)
 - [Certain buttons are greyed out, I can't apply changes through the Helper?](#certain-buttons-are-greyed-out-i-cant-apply-changes-through-the-helper)
 - [I uninstalled controller service from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-controller-service-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
 - [Double input effects within Steam](#double-input-effects-within-steam)
+
+## What is Controller Service?
+Check out the repository [README](https://github.com/Valkirie/ControllerService/blob/main/README.md) and the [main project page](https://github.com/Valkirie/ControllerService).
 
 ## I can't get my "Non-Steam" games to receive inputs
 If your **Non-Steam games** that you've added to your **Steam Library** are not responding to gamepad inputs, follow the steps.
