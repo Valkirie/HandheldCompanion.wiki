@@ -2,6 +2,10 @@
 
 Table of content:
 - [What is Controller Service?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-controller-service)
+- [How do I use it?](https://github.com/Valkirie/ControllerService/wiki/FAQ#how-do-i-use-it)
+- [What is the best way to use my controller in games/emulators?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-the-best-way-to-use-my-controller-in-gamesemulators)
+
+Troubleshooting:
 - [I can't get my "Non-Steam" games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-non-steam-games-to-receive-inputs)
 - [Certain buttons are greyed out, I can't apply changes through the Helper?](#certain-buttons-are-greyed-out-i-cant-apply-changes-through-the-helper)
 - [I uninstalled controller service from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-controller-service-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
@@ -9,6 +13,14 @@ Table of content:
 
 ## What is Controller Service?
 Check out the repository [README](https://github.com/Valkirie/ControllerService/blob/main/README.md) and the [main project page](https://github.com/Valkirie/ControllerService).
+
+## How do I use it?
+Follow the [Installation Guide](https://github.com/Valkirie/ControllerService/wiki/Installation).
+
+## What is the best way to use my controller in games/emulators?
+You need to verify which **Input API** is supported in whatever you are using and if you want to use the virtual DS4 specific functions, like motion controls. The following table should help you:
+
+![](https://am4pap001files.storage.live.com/y4ma8SQqCHyFut60NH15Li6FuLgeWmHzDL2Ku2jd7eSZVzgp-9OwlGZ5nj-XSRF3oEWFDw2am9nfPrAt6Xy7CRNOnPfGvxvKj9679RSmV049mmma2QesrlPJsmmDSCiVvzhQdkQUW4ETCHNxY_YncSeMyzjbJW5rQwQ7ncr6ZgaAK2_8FXI6-MKTJ0c15Di1MrL?width=800&height=248&cropmode=none)
 
 ## I can't get my "Non-Steam" games to receive inputs
 If your **Non-Steam games** that you've added to your **Steam Library** are not responding to gamepad inputs, follow the steps.
