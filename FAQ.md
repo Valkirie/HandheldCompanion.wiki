@@ -39,15 +39,15 @@ You'll need to create a specific application profile through Controller Helper. 
 * Tick either **Whitelisted** or **Use Wrapper**.
 
 ## Certain buttons are greyed out, I can't apply changes through the Helper?
-
 Run the Helper with administrator rights. The Helper works both with and without admin rights, to enact changes within the service, admin rights are required.
 
 ## I uninstalled controller service from my system but now may Ayaneo's controller no longer works!
-
 Reinstall the controller service, run the Helper as admin. Stop the service. Delete service. Uninstall. See the [[Installation]] page for detailed instructions.
 
 ## Double input effects within Steam
-
 If Xbox Extended Feature Support is checked on steam controller settings, uncheck it. (Xbox Extended Feature Support checkmarked and caused steam to load a driver at startup.  i uncheck that, it uninstalled the driver and now i dont see the xbox360 controller in steam.)
 If it's not, click on windows, then type joy.cpl and make sure only one controller is visible.
 If only one controller is visible but steam still receive two inputs, restart the device.
+
+## My guide button isn't summoning Steam
+TODO
