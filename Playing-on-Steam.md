@@ -15,7 +15,7 @@ If for some reason Steam Overlay does not appear, follow these steps to check if
 * When the pop-up appears, click the "In-Game" section.
 * If the "Enable the Steam Overlay while in-game" box is unmarked, check it.
 
-Somehow if your Steam Overlay still isn't usable, restart your Steam Client as administrator and try again.
+> Somehow if your Steam Overlay still isn't usable, restart your Steam Client as administrator and try again.
 
 ## How to Connect Your Virtual DS4 Controller to Steam
 Before you start using your PS4 controller with Steam, there are some preliminary actions you should take, including making sure you have the latest version of the Steam client. Follow these steps:
