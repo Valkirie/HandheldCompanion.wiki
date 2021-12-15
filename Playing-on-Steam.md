@@ -46,13 +46,13 @@ From the resulting screen, you can navigate your **Library**  map specific keybo
 
 ![](https://am4pap001files.storage.live.com/y4mCReQp9vw62NGY9SsrLUcF4k0zoqZjgRLjpMgwdAnXgoRclyxnzZEJao1fwK1zpAbz_nL07K6OmaAYO2qei5dp3ZxFSY8W2bLI0uyeOXjW6WAAPypScUuTdopPzHJvoGDI6Bhhqk1D7kHs9oFhIdsIrinZiaixgzJEOrHz8HC61aatwNRMnGjLaQG1bmYUwfe?width=2555&height=1440&cropmode=none)
 
-Select **Manage Game > Controller Configuration**. From the configuration screen, make sure Steam is displaying a DS4 controller.
+Select **Manage Game (Steam native game) or Manage Shortcut (Non Steam game) > Controller Configuration**. From the configuration screen, make sure Steam is displaying a DS4 controller.
 
 ![](https://am4pap001files.storage.live.com/y4m9uUZ7SCl48FU_aGhDZCtG8jBjM-dNi_h2Ef4z3jp6ybelXOb9NZoVXvE9f86qU5RnWfGGlyfd6P5UYQDFAYnhSOvI1kVZiqEEKd5G6f6l7OpRhmlIQ6ufCcl3Y2Rug-RdQ8DJxFiaqJOyab4mhkZO2tpg33mi3wsOnR0juvLBBfdrv52GuvpNEICIuSE0EmT?width=2555&height=1440&cropmode=none)
 ![](https://am4pap001files.storage.live.com/y4mCfxGBLxkVfDnkMDsyNRtHU1_9bZqhpG0HzpyRYjv7hOSem10AomjV6Bzcw0jX_7hZEqCRbpaoXavcumzPph9J35JKu5USaiRva0oy0POvCcP8NbDLJFeL5m2fOdHJPZN3IEHBLVdzRw6gM2VmwyFxwa2GxcaMA5iPcqHehCuhlNtZYQ77tEIMW9qJRKgLrja?width=2550&height=1440&cropmode=none)
 > Adding controller and gyroscope support to gamepad compatible title : Back 4 Blood
 
-From here, you can either start mapping buttons to your needs or use **Browse Configs** to pull a pre-configured configuration from Steam. We recommend to set your gyroscope to **Mouse Like Joystick**.
+From here, you can either start mapping buttons to your needs or use **Browse Configs** to pull a pre-configured configuration from Steam. We recommend to set your gyroscope to **Mouse Joystick**, upon leaving this will read **Mouse like Joystick**.
 
 ## How to Configure In-Game Controls (Keyboard and Mouse Inputs)
 As stated above, a few games were built with **keyboard and mouse inputs** in mind. Don't worry too much here, you can also map your Virtual DS4 Controller to send keyboard and mouse inputs.
