@@ -4,8 +4,8 @@ Common questions:
 - [What is Controller Service?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-controller-service)
 - [How do I use it?](https://github.com/Valkirie/ControllerService/wiki/FAQ#how-do-i-use-it)
 - [What is the best way to use my controller in games/emulators?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-the-best-way-to-use-my-controller-in-gamesemulators)
-- [What's Universal Motion Control]
-- [Should I always use UMC?]
+- [What's Universal Motion Control](https://github.com/Valkirie/ControllerService/wiki/FAQ#whats-universal-motion-control)
+- [Should I always use UMC?](https://github.com/Valkirie/ControllerService/wiki/FAQ#should-i-always-use-umc)
 
 Troubleshooting:
 - [I can't get my games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-application-to-receive-inputs)
