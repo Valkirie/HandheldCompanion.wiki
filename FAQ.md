@@ -4,6 +4,8 @@ Common questions:
 - [What is Controller Service?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-controller-service)
 - [How do I use it?](https://github.com/Valkirie/ControllerService/wiki/FAQ#how-do-i-use-it)
 - [What is the best way to use my controller in games/emulators?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-the-best-way-to-use-my-controller-in-gamesemulators)
+- [What's Universal Motion Control]
+- [Should I always use UMC?]
 
 Troubleshooting:
 - [I can't get my games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-application-to-receive-inputs)
@@ -22,6 +24,14 @@ Follow the [Installation Guide](https://github.com/Valkirie/ControllerService/wi
 You need to verify which **Input API** is supported in whatever you are using and if you want to use the virtual DS4 specific functions, like motion controls. The following table should help you:
 
 ![](https://am4pap001files.storage.live.com/y4ma8SQqCHyFut60NH15Li6FuLgeWmHzDL2Ku2jd7eSZVzgp-9OwlGZ5nj-XSRF3oEWFDw2am9nfPrAt6Xy7CRNOnPfGvxvKj9679RSmV049mmma2QesrlPJsmmDSCiVvzhQdkQUW4ETCHNxY_YncSeMyzjbJW5rQwQ7ncr6ZgaAK2_8FXI6-MKTJ0c15Di1MrL?width=800&height=248&cropmode=none)
+
+## What's Universal Motion Control?
+
+UMC allow you to translate gyroscope inputs straight into joystick inputs (left stick, right stick) making it a universal approach for games that can't be launched through Steam. UMC also offers a limited level of flexibility through settings like Enable Button, Sensivity, Intensity.
+
+## Should I always use UMC?
+
+We recommend relying on Steam controller support whenever possible because of how efficient and configurable it is. We made UMC to make sure all games are covered, including Microsoft Store titles.
 
 # Troubleshooting
 ## I can't get my application to receive inputs
