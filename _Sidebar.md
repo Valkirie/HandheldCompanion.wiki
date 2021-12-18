@@ -1,6 +1,6 @@
 **Players**
 * [[FAQ]] ❓ 
-* [Troubleshooting]() ❓ 
+* [Troubleshooting](https://github.com/Valkirie/ControllerService/wiki/FAQ) ❓ 
 * [[Installation]] 📦 
 * [[Settings]] 🔧
 
