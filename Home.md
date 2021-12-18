@@ -5,7 +5,7 @@ ControllerService is an open-source solution which provides gyroscope and accele
 * **[[FAQ]]** - Frequently Asked Questions
 * [[Installation]] ![Downloads](https://img.shields.io/github/downloads/Valkirie/ControllerService/latest/total)
 * [[Settings]]
-* [[Troubleshooting]]
+* [Troubleshooting](https://github.com/Valkirie/ControllerService/wiki/FAQ)
 
 ## Community Resources
 
