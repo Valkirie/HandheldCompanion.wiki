@@ -43,6 +43,7 @@ Profile Details
 Profile Options
 - Whitelisted, can access physical controller checkbox, ?
 - Use Wrapper, translates XInput call to DirectInput calls checkbox, ?
+- Universal Motion Control (UMC), translate gyroscope to control. Tick to enable options on right side pane.
 
 6-axis Options
 - Gyrometer Multiplier, ?
@@ -50,6 +51,24 @@ Profile Options
 - Gyro Steering Axis, ?
 - Invert Horizontal Axis, ?
 - Invert Vertical Axis, ?
+
+Universal Motion Controls (UMC)
+
+Style of input, drop down selection:
+- Right stick
+- Left stick
+
+Enable Button, drop down selection:
+- Always on
+- Shoulder left
+- Shoulder right
+- Trigger left
+- Trigger right
+- Thumb left
+- Thumb right
+
+- Sensitivity, linear increase of the reading. Default: 1000, range 500 - 2000
+- Intensity, exponential increase plus compression of higher value. Use this to drastically increase small value at the cost of precision.
 
 ## Settings
 
