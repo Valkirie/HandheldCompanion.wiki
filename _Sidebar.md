@@ -1,5 +1,6 @@
 **Players**
 * [[FAQ]] ❓ 
+* [Troubleshooting]() ❓ 
 * [[Installation]] 📦 
 * [[Settings]] 🔧
 
