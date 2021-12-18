@@ -59,6 +59,7 @@ UMC allows the user to translate gyroscope inputs straight into joystick inputs 
 Style of input, drop down selection:
 - Right stick
 - Left stick
+- Mouse
 
 Enable Button, drop down selection:
 - Always on
@@ -99,5 +100,5 @@ Controller Service, Startup type
 - Boot, ?
 - System, ?
 - Automatic, ?
-- Manual, ?
-- Disabled
+- Manual, the user manually starts the service through windows services manager or through controller helper every time gyro control is wanted.
+- Disabled, prevents the service from executing.
