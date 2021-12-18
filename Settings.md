@@ -54,6 +54,8 @@ Profile Options
 
 Universal Motion Controls (UMC)
 
+UMC allows the user to translate gyroscope inputs straight into joystick inputs (left stick, right stick) making it a universal approach for games that can't be launched through Steam. It is recommended to rely on Steam controller support whenever possible because of how efficient and configurable it is. UMC was made to make sure all games are covered, including Microsoft Store titles.
+
 Style of input, drop down selection:
 - Right stick
 - Left stick
