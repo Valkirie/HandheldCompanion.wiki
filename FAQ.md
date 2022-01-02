@@ -34,7 +34,7 @@ UMC allow you to translate gyroscope inputs straight into joystick inputs (left 
 We recommend relying on Steam controller support whenever possible because of how efficient and configurable it is. We made UMC to make sure all games are covered, including Microsoft Store titles.
 
 # Troubleshooting
-## I can't get my application to receive inputs
+## I can't get my application to receive regular button inputs
 Not all modern games natively support DS4 controllers. None of them natively support motion control. To address that issue, you have a few options.
 
 ### Application is a game
@@ -61,3 +61,13 @@ If only one controller is visible but steam still receive two inputs, restart th
 
 ## My guide button isn't summoning Steam
 TODO
+
+## Regular controls work in game but Universal Motion Control (UMC) does not
+Double check the correct executable (*.exe file) is used in your profile settings. Some games have multiple or a main which opens a specific sub version, for example a 32 or 64 bit variant, which is the one that needs to be selected. Example:
+
+Does not work: "C:\Games\Windows\Ghostrunner\Ghostrunner.exe"
+Does work: "C:\Games\Windows\Ghostrunner\Ghostrunner\Binaries\Win64\Ghostrunner-Win64-Shipping.exe"
+
+It's possible to check which executable is actually running throught Taskmanager -> Processes tab -> Background Processes list, looks for your game name.
+
+In case of doubt, try all.
