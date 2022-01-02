@@ -2,7 +2,7 @@ Controller Service features a Helper GUI with several tabs featuring different s
 
 ## Devices
 
-![Controller Helper Devices Tab](https://user-images.githubusercontent.com/934757/145805359-8ee675db-2eb6-4e9d-8c42-10adbe030715.png)
+![Controller Helper Devices Tab](https://user-images.githubusercontent.com/934757/147883104-e9fd0ba9-d9ca-42ab-830e-9665f8395d9b.png)
 
 The devices tab.
 
@@ -27,7 +27,7 @@ HID Details
 
 ## Profiles
 
-![Controller Helper Profiles Tab](https://user-images.githubusercontent.com/934757/145805405-a1809c49-0eeb-4108-96da-022403509156.png)
+![Controller Helper Profiles Tab](https://user-images.githubusercontent.com/934757/147883108-47bda432-8fff-4e0d-96af-09408206f6a1.png)
 
 Profiles tab, application specific settings, related to the .exe filename.
 
@@ -85,7 +85,7 @@ Enable Button, drop down selection:
 
 ## Settings
 
-![Controller Service Settings Tab](https://user-images.githubusercontent.com/934757/145805420-288f091f-0a58-45fc-aaee-cb2f1ec5c730.png)
+![Controller Service Settings Tab](https://user-images.githubusercontent.com/934757/147883114-3537367b-59f9-477c-bfc2-ebb15f46e8cd.png)
 
 The Settings tab allows for configuring the Helper interaction behavior and handling the Controller Service.
 
@@ -112,3 +112,9 @@ Controller Service, Startup type
 - Automatic, ?
 - Manual, the user manually starts the service through windows services manager or through controller helper every time gyro control is wanted.
 - Disabled, prevents the service from executing.
+
+## About
+
+About page with version information, credentials, useful links and donation possibility.
+
+![Controller Service About Tab](https://user-images.githubusercontent.com/934757/147883120-f956ec68-b687-415a-b9f9-73743fa9279c.png)
