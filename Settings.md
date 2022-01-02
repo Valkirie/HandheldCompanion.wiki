@@ -11,13 +11,13 @@ The devices tab.
 Xinput Details
 - Instance ID, ?
 - Product ID?
-- Device cloak, selection drop down, ?
+- Device cloak, cloack device check box.
 - Device cloak, uncloak on close check box.
 
 Device Details
 - Gyrometer detected, ?
 - Accelerometer detected, ?
-- Touchpad, send inputs, ?
+- Touchpad, send touchpad inputs, ?
 
 HID Details
 
@@ -36,16 +36,16 @@ Profiles tab, application specific settings, related to the .exe filename.
 
 Profile Details
 - Name, desired (human) recognizable name of the profile.
-- Path, application name for which the profile is applicable.
+- Path, application name with path prefix for which the profile is applicable.
 - Delete profile, remove the profile from your system
-- Apply, apply made changes immediately, applicable for all settings on the profile page and allows for live adjustment in game.
+- Update profile, apply made changes immediately, applicable for all settings on the profile page and allows for live adjustment in game.
 
 Profile Options
-- Whitelisted, can access physical controller checkbox, ?
+- Passthrough, can access physical controller checkbox, ?
 - Use Wrapper, translates XInput call to DirectInput calls checkbox, ?
 - Universal Motion Control (UMC), translate gyroscope to control. Tick to enable options on right side pane.
 
-6-axis Options
+Motion Control Options
 - Gyrometer Multiplier, ?
 - Accelerometer Multiplier, ?
 - Gyro Steering Axis, ?
@@ -62,13 +62,23 @@ Style of input, drop down selection:
 - Mouse
 
 Enable Button, drop down selection:
+- A
 - Always on
-- Shoulder left
-- Shoulder right
-- Trigger left
-- Trigger right
-- Thumb left
-- Thumb right
+- B
+- Back
+- DPad Down
+- DPad Left
+- DPad Right
+- DPad Up
+- Left Shoulder
+- Left Thumb
+- Left Trigger
+- Right Shoulder
+- Right Thumb
+- Right Trigger
+- Start
+- X
+- Y
 
 - Sensitivity, linear increase of the reading. Default: 1000, range 500 - 2000
 - Intensity, exponential increase plus compression of higher value. Use this to drastically increase small value at the cost of precision.
