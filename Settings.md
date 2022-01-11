@@ -2,7 +2,7 @@ Controller Service features a Helper GUI with several tabs featuring different s
 
 ## Devices
 
-![Controller Helper Devices Tab](https://user-images.githubusercontent.com/934757/147883104-e9fd0ba9-d9ca-42ab-830e-9665f8395d9b.png)
+![Controller Helper Devices Tab](https://user-images.githubusercontent.com/934757/148825472-c520eb81-9dcc-4603-ba6f-833c8be80aeb.png)
 
 The devices tab.
 
@@ -23,11 +23,11 @@ HID Details
 
 - HID device mode, drop down selection, ?
 - Output rate control, ?
-- Vibration strength, ?
+- Vibration strength, configure desired vibration strength of device.
 
 ## Profiles
 
-![Controller Helper Profiles Tab](https://user-images.githubusercontent.com/934757/147883108-47bda432-8fff-4e0d-96af-09408206f6a1.png)
+![Controller Helper Profiles Tab](https://user-images.githubusercontent.com/934757/148825488-5f4164bd-db3a-4d30-a836-c035f5987df8.png)
 
 Profiles tab, application specific settings, related to the .exe filename.
 
@@ -41,16 +41,16 @@ Profile Details
 - Update profile, apply made changes immediately, applicable for all settings on the profile page and allows for live adjustment in game.
 
 Profile Options
-- Passthrough, can access physical controller checkbox, ?
+- Passthrough, can access physical controller checkbox, ? (also known as whitelist).
 - Use Wrapper, translates XInput call to DirectInput calls checkbox, ?
 - Universal Motion Control (UMC), translate gyroscope to control. Tick to enable options on right side pane.
 
 Motion Control Options
 - Gyrometer Multiplier, ?
 - Accelerometer Multiplier, ?
-- Gyro Steering Axis, ?
-- Invert Horizontal Axis, ?
-- Invert Vertical Axis, ?
+- Gyro Steering Axis, Roll or Yaw. Select the desired steering axis.
+- Invert Horizontal Axis, invert looking left and right motion.
+- Invert Vertical Axis, invert looking up and down motion.
 
 Universal Motion Controls (UMC)
 
@@ -85,7 +85,7 @@ Enable Button, drop down selection:
 
 ## Settings
 
-![Controller Service Settings Tab](https://user-images.githubusercontent.com/934757/147883114-3537367b-59f9-477c-bfc2-ebb15f46e8cd.png)
+![Controller Service Settings Tab](https://user-images.githubusercontent.com/934757/148825497-5828c497-2b1a-4cfc-8194-de1201f93589.png)
 
 The Settings tab allows for configuring the Helper interaction behavior and handling the Controller Service.
 
@@ -117,4 +117,4 @@ Controller Service, Startup type
 
 About page with version information, credentials, useful links and donation possibility.
 
-![Controller Service About Tab](https://user-images.githubusercontent.com/934757/147883120-f956ec68-b687-415a-b9f9-73743fa9279c.png)
+![Controller Service About Tab](https://user-images.githubusercontent.com/934757/148825501-7c08521f-f7e0-465e-8944-96abc89bf360.png)
