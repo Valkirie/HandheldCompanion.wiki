@@ -35,7 +35,7 @@ Profiles tab, application specific settings, related to the .exe filename.
 - Profiles, Create new profile. 
 
 Profile Details
-- Name, desired (human) recognizable name of the profile.
+- Name, name of executable without extension (case insensitive).
 - Path, application name with path prefix for which the profile is applicable.
 - Delete profile, remove the profile from your system
 - Update profile, apply made changes immediately, applicable for all settings on the profile page and allows for live adjustment in game.
