@@ -22,3 +22,5 @@ The emulator is now configured, follow below instructions for per game settings.
 
 - In game configuration, certain games make use of motion controls, these are not always configured to be on by default. Check the settings and configure accordingly.
 - If the gyro controls feel sluggish or too fast, adjust sensitivity scale in Controller Service - Profiles - Cemu, press "Apply" and verify your changes live in game.
+
+Keep in mind that Cemu uses an absolute position of the device, there is no compensation or calibration for the initial position of your device. As such up/down feels natural but looking left and right requires the device to be held upright.
