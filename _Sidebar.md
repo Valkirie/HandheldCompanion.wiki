@@ -3,7 +3,7 @@
 * [Troubleshooting](https://github.com/Valkirie/ControllerService/wiki/FAQ) :boom:
 * [[Installation]] 📦 
 * [[Settings]] 🔧
-* [[API]] 🔧
+* [[API]] :left_right_arrow:
 
 **Community**
 * [Discord](https://discord.gg/cKaZ5SX8kx)
