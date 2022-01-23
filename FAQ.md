@@ -24,7 +24,7 @@ Follow the [Installation Guide](https://github.com/Valkirie/ControllerService/wi
 ## What is the best way to use my controller in games/emulators?
 You need to verify which **Input API** is supported in whatever you are using and if you want to use the virtual DS4 specific functions, like motion controls. The following table should help you:
 
-![](https://github.com/Valkirie/ControllerService/FAQ.png)
+![](https://github.com/Valkirie/ControllerService/blob/bad2e976be2917b0ef0f8224d027fd4dd917128b/FAQ.png)
 
 ## What's Universal Motion Control?
 
