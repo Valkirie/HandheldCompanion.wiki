@@ -10,6 +10,7 @@
 * [[Game Replays]] 🎥 
 
 **Guides**
+* [[Playing on PC]] :computer:
 * [[Playing on Steam]] 🎮 
 * [[Playing on Dolphin]] 🐬 
 * [[Playing on Yuzu]] 🍋  
