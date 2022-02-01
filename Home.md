@@ -15,6 +15,7 @@ ControllerService is an open-source solution which provides gyroscope and accele
 ## Guides
 Learn how to take advantage of Controller Service on all your favorite gaming platforms.
 
+* [[Playing on PC]] - Setup gyroscope control for PC game i.e. not through a platform/store.
 * [[Playing on Steam]] - Setup gyroscope control on Steam
 * [[Playing on Dolphin]] - Setup gyroscope and accelerometer support on Dolphin
 * [[Playing on Yuzu]] - Setup gyroscope and accelerometer support on Yuzu
