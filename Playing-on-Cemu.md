@@ -24,3 +24,5 @@ The emulator is now configured, follow below instructions for per game settings.
 - If the gyro controls feel sluggish or too fast, adjust sensitivity scale in Controller Service - Profiles - Cemu, press "Apply" and verify your changes live in game.
 
 Keep in mind that Cemu uses the absolute position of the device, there is no compensation or calibration for the initial position of your device (yet.. ). As such up/down feels natural but looking left and right requires the device to be held upright.
+
+When testing in game, be sure to press the correct enable button/situation where motion controls are enabled, for example, throwing a Pokéball or aiming with bow and arrow.
