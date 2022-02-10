@@ -10,3 +10,5 @@ Below instructions are to enable the usage of the Controller Service's Universal
 * Select the desired enable button i.e. the button that activated gyro input, this is usually the zoom scope (FPS) or aiming (bow and arrow) button in first or third person games.
 
 Optional further settings, where needed, invert axis and or tune the Gyrometer or Accelerometer multiplier.
+
+When testing in game, be sure to press the selected enable button.
