@@ -19,3 +19,5 @@ The emulator is now configured, follow below instructions for per game settings.
 
 - In game configuration, certain games make use of motion controls, these are not always configured to be on by default. Check the settings and configure accordingly.
 - If the gyro controls feel sluggish or too fast, adjust sensitivity scale in Controller Service - Profiles - Yuzu, press "Apply" and verify your changes live in game.
+
+When testing in game, be sure to press the correct enable button/situation where motion controls are enabled, for example, throwing a Pokéball or aiming with bow and arrow.
