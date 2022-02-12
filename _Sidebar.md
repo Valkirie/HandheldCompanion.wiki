@@ -15,3 +15,4 @@
 * [[Playing on Dolphin]] 🐬 
 * [[Playing on Yuzu]] 🍋  
 * [[Playing on Cemu]] 🎮 
+* [[Connecting with JoyShockMapper]] :link:
