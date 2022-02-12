@@ -9,12 +9,13 @@ JoyShockMapper:
 
 Setup JoyShockMapper with relevant game configuration file.
 
-On the Aya Neo be sure to switch off: Enhance pointer precision
+On the Aya Neo be sure to switch off: Enhance pointer precision in Windows's Mouse Properties -> Options for pointer -> Movement
 
 Make sure no Controller Service profile is available for the intended game
 
-Make any adjustments for behavior in the default profile:
-Swap Roll Yaw
-Invert Horizontal
+Select the DualShock4 controller to be emulated.
+
+Make any adjustments for behavior in the Default profile:
+Gyro Steering Axis: Roll
 
 Do not enable UMC!
