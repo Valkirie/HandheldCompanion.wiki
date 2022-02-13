@@ -19,3 +19,14 @@ Make any adjustments for behavior in the Default profile:
 Gyro Steering Axis: Roll
 
 Do not enable UMC!
+
+Gyro Space, JSM has multiple options for gyro algorithms:
+Local (LOCAL), the default, feels like looking around with a camera, not ideal for FPS games
+World (WORLD_TURN), feels natural for aiming with gyro
+Player (PLAYER_TURN), combination of above, feels natural for aiming.
+
+Add the following to the game config file of JSM:
+GYRO_SPACE = PLAYER_TURN
+
+When using world or player, the X axis needs to be inverted, when doing this in Controller Service there is no effect, apply in game config:
+GYRO_AXIS_X = INVERTED
