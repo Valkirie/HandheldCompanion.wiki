@@ -1,10 +1,10 @@
-Controller Service features a Helper GUI with several tabs featuring different settings and options. This page provides information on the various possibilities on the different tabs.
+Handheld Companion features a GUI with several pages featuring different settings and options. This wiki page provides information on the various possibilities on the pages.
 
 ## Devices
 
 ![Controller Helper Devices Tab](https://user-images.githubusercontent.com/934757/148825472-c520eb81-9dcc-4603-ba6f-833c8be80aeb.png)
 
-The devices tab.
+The devices page.
 
 - Xinput Devices, list of (physical) controller inputs that are emulated.
 
@@ -29,7 +29,7 @@ HID Details
 
 ![Controller Helper Profiles Tab](https://user-images.githubusercontent.com/934757/148825488-5f4164bd-db3a-4d30-a836-c035f5987df8.png)
 
-Profiles tab, application specific settings, related to the .exe filename.
+Profiles page, application specific settings, related to the .exe filename.
 
 - Profiles, list of applications for which the ControllerService can be used and options can be set respectively. The application comes preloaded with several popular profiles.
 - Profiles, Create new profile. 
@@ -85,14 +85,14 @@ Enable Button, drop down selection:
 
 ## Settings
 
-![Controller Service Settings Tab](https://user-images.githubusercontent.com/934757/148825497-5828c497-2b1a-4cfc-8194-de1201f93589.png)
+![Handheld Companion Settings Page](https://user-images.githubusercontent.com/934757/148825497-5828c497-2b1a-4cfc-8194-de1201f93589.png)
 
-The Settings tab allows for configuring the Helper interaction behavior and handling the Controller Service.
+The Settings page allows for configuring the GUI interaction behavior and handling the service.
 
 Interface
-- Run at startup, tick to have the Controller Helper application start on Windows boot.
-- Start Minimized, tick to have the Controller Helper application start minimized in the system tray.
-- Close minimizes, tick to have the Controller Helper application minimize to the system tray when closing the window using the X button.
+- Run at startup, tick to have the GUI application start on Windows boot.
+- Start Minimized, tick to have the GUI application start minimized in the system tray.
+- Close minimizes, tick to have the GUI application minimize to the system tray when closing the window using the X button.
 
 UDP Server
 - Enable, tick to have the UDP server enabled, required for communicating with various applications.
@@ -100,13 +100,13 @@ UDP Server
 - Port field, port of the UDP server
 - Apply button, required to be pressed to immediately apply changes made to the UDP server settings.
 
-Controller Service, Service Status
+Handheld Companion, Service Status
 - Install Service
 - Start Service
 - Delete Service
 - Stop Service
 
-Controller Service, Startup type
+Handheld Companion, Startup type
 - Boot, ?
 - System, ?
 - Automatic, ?
@@ -115,6 +115,6 @@ Controller Service, Startup type
 
 ## About
 
-About page with version information, credentials, useful links and donation possibility.
+About page with device information, version information, credentials, useful links and donation possibility.
 
-![Controller Service About Tab](https://user-images.githubusercontent.com/934757/148825501-7c08521f-f7e0-465e-8944-96abc89bf360.png)
+![Handheld Companion About Page](https://user-images.githubusercontent.com/934757/148825501-7c08521f-f7e0-465e-8944-96abc89bf360.png)
