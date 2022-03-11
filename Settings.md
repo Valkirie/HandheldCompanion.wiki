@@ -1,10 +1,10 @@
 Handheld Companion features a GUI with several pages featuring different settings and options. This wiki page provides information on the various possibilities on the pages.
 
-## Devices
+## Controller
 
-![Controller Helper Devices Tab](https://user-images.githubusercontent.com/934757/148825472-c520eb81-9dcc-4603-ba6f-833c8be80aeb.png)
+![Handheld Companion Controller Page](https://user-images.githubusercontent.com/934757/156935541-5e54c35d-4bc9-4c7d-b4f4-c992805d2e3c.png)
 
-The devices page.
+The controller page.
 
 - Xinput Devices, list of (physical) controller inputs that are emulated.
 
@@ -27,7 +27,7 @@ HID Details
 
 ## Profiles
 
-![Controller Helper Profiles Tab](https://user-images.githubusercontent.com/934757/148825488-5f4164bd-db3a-4d30-a836-c035f5987df8.png)
+![Handheld Companion Profiles Page](https://user-images.githubusercontent.com/934757/156935542-411bb01e-dc5e-4193-920c-76ac45e3fcc8.png)
 
 Profiles page, application specific settings, related to the .exe filename.
 
@@ -85,7 +85,7 @@ Enable Button, drop down selection:
 
 ## Settings
 
-![Handheld Companion Settings Page](https://user-images.githubusercontent.com/934757/148825497-5828c497-2b1a-4cfc-8194-de1201f93589.png)
+![Handheld Companion Settings Page](https://user-images.githubusercontent.com/934757/156935547-da4334ee-fa94-4d92-810d-06245c2dad75.png)
 
 The Settings page allows for configuring the GUI interaction behavior and handling the service.
 
@@ -117,4 +117,4 @@ Handheld Companion, Startup type
 
 About page with device information, version information, credentials, useful links and donation possibility.
 
-![Handheld Companion About Page](https://user-images.githubusercontent.com/934757/148825501-7c08521f-f7e0-465e-8944-96abc89bf360.png)
+![Handheld Companion About Page](https://user-images.githubusercontent.com/934757/156935551-37798138-1fcd-4147-a1a0-beaa8ca83d73.png)
