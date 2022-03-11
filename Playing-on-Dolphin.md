@@ -1,3 +1,3 @@
-Dolphin support is available for the Controller Service.
+Dolphin support is available for the Handheld Companion.
 
 Instructions currently unavailable. 
