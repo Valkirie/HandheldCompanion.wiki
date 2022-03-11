@@ -7,9 +7,7 @@ Handheld Companion features a GUI with several pages featuring different setting
 The controller page.
 
 - Connect selected controller
-- Select controller type
--- Emulated DualShock 4
--- Emulated Xbox Controller
+- Select controller type, Emulated DualShock 4, Emulated Xbox Controller
 - Vibration strength, configure desired vibration strength of device 0 - 100 % in increments of 10.
 
 Device Details
@@ -88,28 +86,24 @@ Enable Button, drop down selection:
 The Settings page allows for configuring the GUI interaction behavior and handling the service.
 
 Interface
-- Run at startup, tick to have the GUI application start on Windows boot.
-- Start Minimized, tick to have the GUI application start minimized in the system tray.
+- Auto start application, tick to have the GUI application start on Windows boot.
+- Open application in background, tick to have the GUI application start minimized in the system tray.
 - Close minimizes, tick to have the GUI application minimize to the system tray when closing the window using the X button.
+- Application theme, dark or light mode GUI colors.
+
+Notifications
+- Toast notification, tick to enable or disable Windows system notification by Handheld Companion.
+
+Service Startup Type
+- Automatic, ?
+- Manual, the user manually starts the service through windows services manager or through controller helper every time gyro control is wanted.
+- Disabled, prevents the service from executing.
 
 UDP Server
 - Enable, tick to have the UDP server enabled, required for communicating with various applications.
 - IP Address field, IP address of the UDP server
 - Port field, port of the UDP server
 - Apply button, required to be pressed to immediately apply changes made to the UDP server settings.
-
-Handheld Companion, Service Status
-- Install Service
-- Start Service
-- Delete Service
-- Stop Service
-
-Handheld Companion, Startup type
-- Boot, ?
-- System, ?
-- Automatic, ?
-- Manual, the user manually starts the service through windows services manager or through controller helper every time gyro control is wanted.
-- Disabled, prevents the service from executing.
 
 ## About
 
