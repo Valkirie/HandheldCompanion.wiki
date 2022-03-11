@@ -6,24 +6,22 @@ Handheld Companion features a GUI with several pages featuring different setting
 
 The controller page.
 
-- Xinput Devices, list of (physical) controller inputs that are emulated.
-
-Xinput Details
-- Instance ID, ?
-- Product ID?
-- Device cloak, cloack device check box.
-- Device cloak, uncloak on close check box.
+- Connect selected controller
+- Select controller type
+-- Emulated DualShock 4
+-- Emulated Xbox Controller
+- Vibration strength, configure desired vibration strength of device 0 - 100 % in increments of 10.
 
 Device Details
-- Gyrometer detected, ?
-- Accelerometer detected, ?
-- Touchpad, send touchpad inputs, ?
 
-HID Details
+- Device Name
+- Instance ID
+- Product ID
 
-- HID device mode, drop down selection, ?
-- Output rate control, ?
-- Vibration strength, configure desired vibration strength of device.
+Device Cloaking
+
+- Device cloak, cloak device check box.
+- Device cloak, uncloak on close check box.
 
 ## Profiles
 
