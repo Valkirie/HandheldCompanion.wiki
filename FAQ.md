@@ -1,21 +1,21 @@
 # Frequently Asked Questions
 
 Common questions:
-- [What is Controller Service?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-controller-service)
+- [What is Handheld Companion?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-handheld-companion)
 - [How do I use it?](https://github.com/Valkirie/ControllerService/wiki/FAQ#how-do-i-use-it)
 - [What is the best way to use my controller in games/emulators?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-the-best-way-to-use-my-controller-in-gamesemulators)
-- [What's Universal Motion Control](https://github.com/Valkirie/ControllerService/wiki/FAQ#whats-universal-motion-control)
+- [What's Universal Motion Control / UMC](https://github.com/Valkirie/ControllerService/wiki/FAQ#whats-universal-motion-control)
 - [Should I always use UMC?](https://github.com/Valkirie/ControllerService/wiki/FAQ#should-i-always-use-umc)
 
 Troubleshooting:
 - [I can't get my games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-application-to-receive-inputs)
 - [Certain buttons are greyed out, I can't apply changes through the Helper?](#certain-buttons-are-greyed-out-i-cant-apply-changes-through-the-helper)
-- [I uninstalled controller service from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-controller-service-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
+- [I uninstalled Handheld Companion from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-handheld-companion-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
 - [Double input effects within Steam](#double-input-effects-within-steam)
 - [Regular controls work in game but universal motion control does not](#regular-controls-work-in-game-but-universal-motion-control-umc-does-not)
 
 # Common questions
-## What is Controller Service?
+## What is Handheld Companion?
 Check out the repository [README](https://github.com/Valkirie/ControllerService/blob/main/README.md) and the [main project page](https://github.com/Valkirie/ControllerService).
 
 ## How do I use it?
@@ -52,11 +52,11 @@ You'll need to create a specific application profile through Controller Helper. 
 ## Certain buttons are greyed out, I can't apply changes through the Helper?
 Run the Helper with administrator rights. The Helper works both with and without admin rights, to enact changes within the service, admin rights are required.
 
-## I uninstalled controller service from my system but now may Ayaneo's controller no longer works!
-Reinstall the controller service, run the Helper as admin. Stop the service. Delete service. Uninstall. See the [[Installation]] page for detailed instructions.
+## I uninstalled Handheld Companion from my system but now may Ayaneo's controller no longer works!
+Reinstall the Handheld Companion run the application as admin. Stop the service. Delete service. Uninstall. See the [[Installation]] page for detailed instructions.
 
 ## Double input effects within Steam
-If Xbox Extended Feature Support is checked on steam controller settings, uncheck it. (Xbox Extended Feature Support checkmarked and caused steam to load a driver at startup.  i uncheck that, it uninstalled the driver and now i dont see the xbox360 controller in steam.)
+If Xbox Extended Feature Support is checked on steam controller settings, uncheck it. (Xbox Extended Feature Support checkmarked and caused steam to load a driver at startup.  I uncheck that, it uninstalled the driver and now I no longer see the xbox360 controller in steam.)
 If it's not, click on windows, then type joy.cpl and make sure only one controller is visible.
 If only one controller is visible but steam still receive two inputs, restart the device.
 
