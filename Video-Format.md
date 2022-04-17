@@ -26,21 +26,19 @@
 
 Video Overlay Info
 
-Subject
-Game
-Platform
+Subject Category Game Platform
 
 Example:
 
-Motion Steering
-Split/Second
-Aya Neo 2021 Pro
-
-Additional Text
+Motion Steering Gameplay Split/Second Aya Neo 2021 Pro
 Subtitle placement
 
+Additional Text?
+
 Video Title:
+
 Subject - Category | Platform - Game
+
 Motion Steering -  Gameplay | Aya Neo Pro 2021 - Split/Second
 
 Video Categories
