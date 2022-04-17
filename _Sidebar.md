@@ -16,3 +16,6 @@
 * [[Playing on Yuzu]] 🍋  
 * [[Playing on Cemu]] 🎮 
 * [[Connecting with JoyShockMapper]] :link:
+
+** Development **
+* [[Video Format]] 🎥 
