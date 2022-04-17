@@ -23,3 +23,18 @@
 ### Editing
 
 - Fade from black at start, fade to black end. Three seconds.
+
+Video Overlay Info
+
+Subject
+Game
+Platform
+
+Example:
+
+Motion Steering
+Split/Second
+Aya Neo 2021 Pro
+
+Additional Text
+Subtitle placement
