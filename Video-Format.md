@@ -38,3 +38,12 @@ Aya Neo 2021 Pro
 
 Additional Text
 Subtitle placement
+
+Video Title:
+Subject - Category | Platform - Game
+Motion Steering -  Gameplay | Aya Neo Pro 2021 - Split/Second
+
+Video Categories
+- Tech Demo
+- Gameplay
+- Instructional
