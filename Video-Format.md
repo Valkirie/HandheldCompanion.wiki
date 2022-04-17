@@ -19,3 +19,7 @@
 - App logo
 - Title/description
 - Link to youtube guide
+
+### Editing
+
+- Fade from black at start, fade to black end. Three seconds.
