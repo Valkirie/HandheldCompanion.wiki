@@ -26,11 +26,13 @@
 
 Video Overlay Info
 
-Subject Category Game Platform
+White text with black shadow (invert if needed for game)
+
+Subject - Video Category | Platform  -Game
 
 Example:
 
-Motion Steering Gameplay Split/Second Aya Neo 2021 Pro
+Motion Steering - Gameplay | Aya Neo 2021 Pro - Split/Second
 Subtitle placement
 
 Additional Text?
