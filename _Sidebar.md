@@ -17,5 +17,5 @@
 * [[Playing on Cemu]] 🎮 
 * [[Connecting with JoyShockMapper]] :link:
 
-** Development **
+**Development**
 * [[Video Format]] 🎥 
