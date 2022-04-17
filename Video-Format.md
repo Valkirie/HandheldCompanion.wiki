@@ -26,7 +26,7 @@
 
 Video Overlay Info
 
-White text with black shadow (invert if needed for game)
+White text with black shadow (invert if needed for game), fade in and out, 1 second.
 
 Subject - Video Category | Platform  -Game
 
