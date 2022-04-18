@@ -7,8 +7,8 @@
 ### Style guide
 - Title font:
 - Text font: Segoe UI
-- Text color light:
-- Text color dark: 
+- Text color light: #f2f2f2 with shadow
+- Text color dark: #000000 with shadow
 - Highlight color orange: HEX #EC5220 RGB 236  82  32
 - Background color white: HEX #F2F2F2 RGB 242 242 242
 - Background color white alt: HEX #E6E6E6 RGB 230 230 230
