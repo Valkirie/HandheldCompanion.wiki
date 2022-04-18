@@ -2,6 +2,7 @@
 
 - Set device to 720p or 1080p resolution. 
 - Set device to max power plan
+- Disable game music, leave on sound effects.
 
 ### Style guide
 - Title font:
