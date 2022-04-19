@@ -1,7 +1,7 @@
 Below instructions are to enable the usage of the Handheld Companion within Cemu.
 
 Precondition:
-- Handheld Companion is installed, running and UDP service is available. See instructions here [[Installation]].
+- Handheld Companion is installed, running with DS4 emulated controller. See instructions here [[Installation]].
 - Cemu is installed. Website: [[https://cemu.info/]]
 - Cemuhook is installed. Website: [[https://cemuhook.sshnuke.net/]]
 
