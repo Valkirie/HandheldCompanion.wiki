@@ -2,7 +2,7 @@
 
 Below instructions are to enable the usage of the Handheld Companion within Yuzu.
 
-Precondition, Handheld Companion is installed, running and UDP service is available. See instructions here [[Installation]].
+Precondition, Handheld Companion is installed, running and DS4 controller is selected for emulation. See instructions here [[Installation]].
 
 - Open the Yuzu application.
 - From the Yuzu menu bar, select "Emulation", "Configure...".
