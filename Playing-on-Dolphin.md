@@ -10,10 +10,16 @@ Configuration:
 - From the Dolphin menu bar, select "Options", "Controller Settings"
 - From the "Wii Remotes" section, selection "Emulate the Wii's Bluetooth adapter" and press the "Configure" button.
 - Select the "Motion Input" tab, click the "Alternate Input Sources" button. 
+
+![image](https://user-images.githubusercontent.com/14330834/163939850-81230518-d8b5-47bf-bf71-97ab653ebc5d.png)
+
 - Tick the "Enable" box followed by the "Add" button.
 - Use the following information, Description: Controller Service, Server IP Address: 127.0.0.1, Server Port 26760
 - Press the "Add" button.
 - The DSU Client Controller Service should now be available from the Device drop down selection on the Wii Remote 1 configuration page.
+
+![image](https://user-images.githubusercontent.com/14330834/163939966-ca4cc3a2-cd04-4685-9661-051bbe1b2514.png)
+
 - Select the "General and Options" tab and configure/map buttons as desired. Save as a profile in the top right for later convenience.
 
 Additional useful information from Dolphin wiki:
