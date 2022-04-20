@@ -7,6 +7,7 @@
 ### Recording
 
 - OBS Studio - Settings - Output - Recording - Recording Quality - Indistinguishable Quality Large File Size
+- OBS Studio - Display Capture
 
 ### Style guide
 - Title font:
