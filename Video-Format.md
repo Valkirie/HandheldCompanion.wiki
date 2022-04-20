@@ -56,4 +56,5 @@ Video Categories
 
 ### Encoding
 
+- Project 720p or 1080p 60 FPS
 - Project - Render Generic MP4 Quality Video 15 Audio 256
