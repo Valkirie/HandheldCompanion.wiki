@@ -4,6 +4,10 @@
 - Set device to max power plan
 - Disable game music, leave on sound effects.
 
+### Recording
+
+- OBS Studio - Settings - Output - Recording - Recording Quality - Indistinguishable Quality Large File Size
+
 ### Style guide
 - Title font:
 - Text font: Segoe UI
