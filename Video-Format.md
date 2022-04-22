@@ -26,12 +26,6 @@
 - Background color black: HEX #1F1F1F RGB 31 31 31
 - Background color black alt: HEX #2B2B2B RGB 43 43 43
 
-### Thumbnail
-- Game footage background
-- App logo
-- Title/description
-- Link to youtube guide
-
 ### Editing
 
 - Fade from black at start, fade to black end. Three seconds.
@@ -76,6 +70,7 @@ Use Thumbnail template with layers
 - Replace handheld image, crop/cut, magic wand select, delete greenscreen
 - Feather edges
 - Save as .png
+- Upload to Youtube
 
 Set chapters, add the following to the description:
 00:00 - Intro
