@@ -1,19 +1,25 @@
+### Software
+
+- OBS Studio https://obsproject.com/
+- Kdenlive https://kdenlive.org/
+- Paint.net https://www.getpaint.net/
+
 ### Preparation
 
 - Set device to 720p or 1080p resolution. 
 - Set device to max power plan
-- Disable game music, leave on sound effects.
+- Disable game music (if possible), leave on sound effects.
 
 ### Recording
 
 - OBS Studio - Settings - Output - Recording - Recording Quality - Indistinguishable Quality Large File Size
-- OBS Studio - Display Capture
+- OBS Studio - Display Capture - Disable Mouse
 
 ### Style guide
 - Title font:
 - Text font: Segoe UI
 - Text color light: #f2f2f2 with shadow
-- Text color dark: #000000 with shadow
+- Text color dark: #1F1F1F with shadow
 - Highlight color orange: HEX #EC5220 RGB 236  82  32
 - Background color white: HEX #F2F2F2 RGB 242 242 242
 - Background color white alt: HEX #E6E6E6 RGB 230 230 230
@@ -34,7 +40,7 @@ Video Overlay Info
 
 White text with black shadow (invert if needed for game), fade in and out, 1 second.
 
-Subject - Video Category | Platform  -Game
+Subject | Platform  -Game
 
 Example:
 
@@ -45,16 +51,33 @@ Additional Text?
 
 Video Title:
 
-Subject - Category | Platform - Game
+Subject - Handheld Companion
 
-Motion Steering -  Gameplay | Aya Neo Pro 2021 - Split/Second
+Motion Steering - Handheld Companion
 
 Video Categories
-- Tech Demo
-- Gameplay
+- Features
 - Instructional
+- Gameplay
 
 ### Encoding
 
 - Project 720p or 1080p 60 FPS
 - Project - Render Generic MP4 Quality Video 15 Audio 256
+
+### Youtube
+
+Thumbnail
+- Take screenshot of video starting point in game
+- Take screenshot of camera capture
+
+Use Thumbnail template with layers
+- Replace screenshot with game
+- Replace handheld image, crop/cut, magic wand select, delete greenscreen
+- Feather edges
+- Save as .png
+
+Set chapters, add the following to the description:
+00:00 - Intro
+00:03 - GUI - Configuration 
+00:28 - Gameplay
