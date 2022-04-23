@@ -2,7 +2,7 @@
 
 - OBS Studio https://obsproject.com/
 - Kdenlive https://kdenlive.org/
-- Paint.net https://www.getpaint.net/
+- Paint.net https://www.getpaint.net/ + Boltbaits plugin set https://www.boltbait.com/pdn/
 
 ### Preparation
 
@@ -64,7 +64,7 @@ Thumbnail
 Use Thumbnail template with layers
 - Replace screenshot with game
 - Replace handheld image, crop/cut, magic wand select, delete greenscreen
-- Feather edges
+- Feather edges, select layer with green screen element, apply 2px feater (effects > Object menu > Feather)
 - Save as .png
 - Upload to Youtube
 
