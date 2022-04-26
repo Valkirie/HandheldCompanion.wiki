@@ -28,22 +28,21 @@
 
 ### Editing
 
-- Fade from at start, fade to at end. Three seconds.
-- Use short fades 0.5 - 1 second for GUI and handheld video
+- Use short fades 0.5 - 1 second for intro logo, GUI and handheld video
 - Use medium fades 2 - 3 second for gameplay video 
-- Use background color black to have fade coincide with intro and GUI.
+- Use background color black to have fade coincide with intro and GUI except for final ending.
 
 Video Overlay Info
 
-White text with black shadow (invert if needed for game), fade in and out, 1 second.
+White text with black shadow (invert if needed for game), fade in and out, 1 second. Centre alignment after updating gtext.
 
-Subject | Platform  -Game
+Subject | Platform - Game
 
 Example:
 
 Motion Steering - Gameplay | Aya Neo 2021 Pro - Split/Second
 
-Video Title: Subject - Handheld Companion, example: Motion Steering - Handheld Companion
+Video Title: Subject - Game - Handheld Companion, example: Motion Steering - Split/Second - Handheld Companion
 
 Video Categories
 - Features
