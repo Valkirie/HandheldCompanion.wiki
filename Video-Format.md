@@ -9,6 +9,7 @@
 - Set device to 720p or 1080p resolution. 
 - Set device to max power plan
 - Disable game music (if possible), leave on sound effects.
+- Set Windows task bar to automatically hide (for GUI video).
 
 ### Recording
 
