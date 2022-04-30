@@ -1,0 +1,9 @@
+Set VS to Release
+Clear the solution
+Delete the bin folder
+Compile (build solution)
+Edit the iss file. Search for Debug, change to release
+
+Go to Github page release
+Create a new release in github releases page "Draft new release"
+Build format name same as before.
