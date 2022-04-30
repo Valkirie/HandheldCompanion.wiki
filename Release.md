@@ -11,7 +11,8 @@
 * Clean the solution
 * Delete the bin folder
 * Compile (build solution)
-* Edit the iss file. Search for Debug, change to release
+* Edit the iss file. Search for Debug, change to release (if needed)
+* Run the iss file
 
 ### Release
 
