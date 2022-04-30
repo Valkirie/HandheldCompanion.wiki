@@ -8,7 +8,7 @@
 ### Build
 
 * Set VS to Release
-* Clear the solution
+* Clean the solution
 * Delete the bin folder
 * Compile (build solution)
 * Edit the iss file. Search for Debug, change to release
