@@ -1,3 +1,10 @@
+### Update version
+
+* Update ControllerService.iss line ~650
+* Update ControllerService/AssemblyInfo1.cs
+* Update HandheldCompanion/HandheldCompanion.csproj
+* Commit/Push etc
+
 ### Build
 
 * Set VS to Release
