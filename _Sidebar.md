@@ -19,3 +19,4 @@
 
 **Development**
 * [[Video Format]] 🎥 
+* [[Release]] 🎆 
