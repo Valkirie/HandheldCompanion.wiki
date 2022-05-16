@@ -37,8 +37,8 @@ Profile Details
 - Update profile, apply made changes immediately, applicable for all settings on the profile page and allows for live adjustment in game.
 
 Profile Options
-- Passthrough, can access physical controller checkbox, ? (also known as whitelist).
-- Use Wrapper, translates XInput call to DirectInput calls checkbox, ?
+- Passthrough, can access physical controller checkbox. Allow the game to access the physical controller (therefore ignore gyro functionalities). This option is here to avoid having to turn off the service for a specific game.
+- Use Wrapper, translates XInput call to DirectInput calls checkbox.  DS4 Controller is a DInput controller. A few games can't handle DInput controllers so it'll disguise the DS4 DInput controller as a XInput XBOX controller. **This could trigger a few anti-cheat systems!**
 - Universal Motion Control (UMC), translate gyroscope to control. Tick to enable options on right side pane.
 
 Motion Control Options
@@ -98,12 +98,6 @@ Service Startup Type
 - Automatic, ?
 - Manual, the user manually starts the service through windows services manager or through controller helper every time gyro control is wanted.
 - Disabled, prevents the service from executing.
-
-UDP Server
-- Enable, tick to have the UDP server enabled, required for communicating with various applications.
-- IP Address field, IP address of the UDP server
-- Port field, port of the UDP server
-- Apply button, required to be pressed to immediately apply changes made to the UDP server settings.
 
 ## About
 
