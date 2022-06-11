@@ -38,12 +38,11 @@ Profile settings
 
 Global settings
 - Allow application access to device physical controller, checkbox. Allow the application to access the physical controller (therefore ignore gyro functionalities). This option is here to avoid having to turn off the service for a specific game. Also known as "Passthrough".
-- Use Wrapper, translates XInput call to DirectInput calls checkbox.  DS4 Controller is a DInput controller. A few games can't handle DInput controllers so it'll disguise the DS4 DInput controller as a XInput XBOX controller. **This could trigger a few anti-cheat systems!**
-- Universal Motion Control (UMC), translate gyroscope to control. Tick to enable options on right side pane.
+- Translates XInput call to DirectInput calls checkbox.  DS4 Controller is a DInput controller. A few games can't handle DInput controllers so it'll disguise the DS4 DInput controller as a XInput XBOX controller. Also known as "Wrapper". "**This could trigger a few anti-cheat systems!**
 
 Motion control settings
-- Gyrometer Multiplier, ?
-- Accelerometer Multiplier, ?
+- Gyrometer Multiplier, multiplies angular velocity values.
+- Accelerometer Multiplier, multiplies acceleration values.
 - Gyro Steering Axis, Roll or Yaw. Select the desired steering axis.
 - Invert Horizontal Axis, invert looking left and right motion.
 - Invert Vertical Axis, invert looking up and down motion.
@@ -51,6 +50,8 @@ Motion control settings
 Universal Motion Control (UMC) settings
 
 UMC allows the user to translate gyroscope inputs straight into joystick inputs (left stick, right stick) making it a universal approach for games that can't be launched through Steam. It is recommended to rely on Steam controller support whenever possible because of how efficient and configurable it is. UMC was made to make sure all games are covered, including Microsoft Store titles.
+
+- Universal Motion Control (UMC), translate gyroscope to control. Tick to enable options on right side pane.
 
 Style of input, drop down selection:
 - Right stick
