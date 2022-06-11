@@ -2,19 +2,16 @@ Handheld Companion features a GUI with several pages featuring different setting
 
 ## Controller
 
-![Handheld Companion Controller Page](https://user-images.githubusercontent.com/934757/156935541-5e54c35d-4bc9-4c7d-b4f4-c992805d2e3c.png)
+![Handheld Companion Controller Page](https://user-images.githubusercontent.com/14330834/173178634-ce12480d-2caf-410e-be21-c231af1dcbfc.png)
 
 The controller page.
 
-- Connect selected controller
+- Connect selected virtual controller
 - Select controller type, Emulated DualShock 4, Emulated Xbox Controller
 - Vibration strength, configure desired vibration strength of device 0 - 100 % in increments of 10.
 
-Device Details
-
-- Device Name
-- Instance ID
-- Product ID
+Input devices
+- Select preferred input device for emulated controller, all detected controllers (built in and external) are shown here. 
 
 Device Cloaking
 
