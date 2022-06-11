@@ -16,6 +16,7 @@
 * [[Playing on Yuzu]] 🍋  
 * [[Playing on Cemu]] 🎮 
 * [[Connecting with JoyShockMapper]] :link:
+* [[External USB IMU]] 🔌 
 
 **Development**
 * [[Video Format]] 🎥 
