@@ -20,11 +20,11 @@ Device Cloaking
 
 ## Profiles
 
-![Handheld Companion Profiles Page](https://user-images.githubusercontent.com/934757/156935542-411bb01e-dc5e-4193-920c-76ac45e3fcc8.png)
+![Handheld Companion Profiles Page](https://user-images.githubusercontent.com/14330834/173178833-75462338-ad5e-47a3-aba2-1333e8e77284.png)
 
 Profiles page, application specific settings, related to the .exe filename.
 
-- Profiles, list of applications for which the ControllerService can be used and options can be set respectively. The application comes preloaded with several popular profiles.
+- Profiles, list of applications for which Handheld Companion can be used and options can be set respectively. The application comes preloaded with several popular profiles.
 - Profiles, Create new profile. 
 
 Profile Details
@@ -32,20 +32,23 @@ Profile Details
 - Path, application name with path prefix for which the profile is applicable.
 - Delete profile, remove the profile from your system
 - Update profile, apply made changes immediately, applicable for all settings on the profile page and allows for live adjustment in game.
+- Enable profile, toggle on off, profile can be disabled. Note that the Default profile will always be applied.
 
-Profile Options
-- Passthrough, can access physical controller checkbox. Allow the game to access the physical controller (therefore ignore gyro functionalities). This option is here to avoid having to turn off the service for a specific game.
+Profile settings
+
+Global settings
+- Allow application access to device physical controller, checkbox. Allow the application to access the physical controller (therefore ignore gyro functionalities). This option is here to avoid having to turn off the service for a specific game. Also known as "Passthrough".
 - Use Wrapper, translates XInput call to DirectInput calls checkbox.  DS4 Controller is a DInput controller. A few games can't handle DInput controllers so it'll disguise the DS4 DInput controller as a XInput XBOX controller. **This could trigger a few anti-cheat systems!**
 - Universal Motion Control (UMC), translate gyroscope to control. Tick to enable options on right side pane.
 
-Motion Control Options
+Motion control settings
 - Gyrometer Multiplier, ?
 - Accelerometer Multiplier, ?
 - Gyro Steering Axis, Roll or Yaw. Select the desired steering axis.
 - Invert Horizontal Axis, invert looking left and right motion.
 - Invert Vertical Axis, invert looking up and down motion.
 
-Universal Motion Controls (UMC)
+Universal Motion Control (UMC) settings
 
 UMC allows the user to translate gyroscope inputs straight into joystick inputs (left stick, right stick) making it a universal approach for games that can't be launched through Steam. It is recommended to rely on Steam controller support whenever possible because of how efficient and configurable it is. UMC was made to make sure all games are covered, including Microsoft Store titles.
 
