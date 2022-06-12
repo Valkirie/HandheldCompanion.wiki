@@ -20,4 +20,6 @@ Learn how to take advantage of Controller Service on all your favorite gaming pl
 * [[Playing on Dolphin]] - Setup gyroscope and accelerometer support on Dolphin
 * [[Playing on Yuzu]] - Setup gyroscope and accelerometer support on Yuzu
 * [[Playing on Cemu]] - Setup gyroscope and accelerometer support on Cemu
+* [[Xbox Live Gamepass]] - Setup motion control for Xbox Live Gamepass games
 * [[Connecting with JoyShockMapper]] - Setup Controller Service to work with JoyShockMapper for motion control and flick stick functionality
+* [[External USB IMU]]
