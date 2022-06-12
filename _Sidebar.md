@@ -15,7 +15,7 @@
 * [[Playing on Dolphin]] 🐬 
 * [[Playing on Yuzu]] 🍋  
 * [[Playing on Cemu]] 🎮 
-* [[Xbox Live]] 
+* [[Xbox Live Gamepass]] 💳 
 * [[Connecting with JoyShockMapper]] 🔗 
 * [[External USB IMU]] 🔌 
 
