@@ -10,13 +10,15 @@
 * [[Game Replays]] 🎥 
 
 **Guides**
-* [[Playing on PC]] :computer:
+* [[Playing on PC]] 🖥️ 
 * [[Playing on Steam]] 🎮 
 * [[Playing on Dolphin]] 🐬 
 * [[Playing on Yuzu]] 🍋  
 * [[Playing on Cemu]] 🎮 
-* [[Connecting with JoyShockMapper]] :link:
+* [[Xbox Live]] 
+* [[Connecting with JoyShockMapper]] 🔗 
 * [[External USB IMU]] 🔌 
+
 
 **Development**
 * [[Video Format]] 🎥 
