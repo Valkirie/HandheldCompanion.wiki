@@ -69,6 +69,9 @@ Use Thumbnail template with layers
 - Upload to Youtube
 
 Set chapters, add the following to the description:
+
 00:00 - Intro
+
 00:03 - GUI - Configuration 
+
 00:28 - Gameplay
