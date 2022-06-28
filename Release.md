@@ -19,3 +19,21 @@
 * Go to Github page release
 * Create a new release in github releases page "Draft new release"
 * Build format name same as before.
+
+### Formats
+
+Github release
+
+## What's Changed
+
+**Features**
+- Text
+
+**Improvements**
+- Text
+
+**Bugfixes**
+- Text
+
+**Tickets clodes**
+#1234
