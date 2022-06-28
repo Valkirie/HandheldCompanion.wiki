@@ -35,5 +35,8 @@ Github release
 **Bugfixes**
 - Text
 
-**Tickets clodes**
+**Tickets closed**
+
 #1234
+
+Discord
