@@ -1,6 +1,6 @@
 ### Update version
 
-* Update ControllerService.iss line ~650 version number and configuration type (release or debug)
+* Update ControllerService.iss line ~382 version number and configuration type (release or debug)
 * Update ControllerService/AssemblyInfo1.cs
 * Update HandheldCompanion/HandheldCompanion.csproj
 * Commit/Push etc
