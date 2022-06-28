@@ -40,3 +40,18 @@ Github release
 #1234
 
 Discord
+
+New release version 0.10.1.0. :partying_face: 
+https://github.com/Valkirie/ControllerService/releases/tag/bin-rc-0.10.1.0
+
+> **Features**
+> 
+> - Text
+> 
+> **Improvements**
+> 
+> - Text
+> 
+> **Bugfixes**
+> 
+> - Text
