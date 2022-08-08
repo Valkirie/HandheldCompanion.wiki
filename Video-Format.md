@@ -24,8 +24,8 @@
 - Highlight color orange: HEX #EC5220 RGB 236  82  32
 - Background color white: HEX #F2F2F2 RGB 242 242 242
 - Background color white alt: HEX #E6E6E6 RGB 230 230 230
-- Background color black: HEX #1F1F1F RGB 31 31 31
-- Background color black alt: HEX #2B2B2B RGB 43 43 43
+- Background color black: HEX #202020 RGB 32 32 32
+- Background color black alt: HEX #272727 RGB 39 39 39
 
 ### Editing
 
