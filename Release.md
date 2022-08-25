@@ -40,7 +40,7 @@ Github release
 
 Discord
 
-New release version 0.10.1.0. :partying_face: 
+New release version 0.11.5.0. :partying_face: 
 https://github.com/Valkirie/ControllerService/releases/tag/bin-rc-0.10.1.0
 
 > **Features**
