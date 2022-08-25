@@ -11,8 +11,7 @@
 * Clean the solution
 * Delete the bin folder
 * Compile (build solution)
-* Edit the iss file. Search for Debug, change to release (if needed)
-* Run the iss file
+* Run the default and offline installer iss files
 
 ### Release
 
