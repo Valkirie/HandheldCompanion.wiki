@@ -33,6 +33,10 @@
 - Use medium fades 2 - 3 second for gameplay video 
 - Use background color black to have fade coincide with intro and GUI except for final ending.
 
+Voice
+
+Amazon Polly, Salli Female 
+
 Video Overlay Info
 
 White text with black shadow (invert if needed for game), fade in and out, 1 second. Centre alignment after updating gtext.
@@ -53,7 +57,7 @@ Video Categories
 ### Encoding
 
 - Project 720p or 1080p 60 FPS
-- Project - Render Generic MP4 Quality Video 15 Audio 256
+- Project - Render Generic MP4 Quality High
 
 ### Youtube
 
