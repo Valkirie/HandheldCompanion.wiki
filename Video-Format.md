@@ -8,7 +8,6 @@
 
 - Set device to 720p or 1080p resolution. 
 - Set device to max power plan
-- Disable game music (if possible), leave on sound effects.
 - Set Windows task bar to automatically hide (for GUI video).
 
 ### Recording
@@ -39,13 +38,7 @@ Amazon Polly, Salli Female
 
 Video Overlay Info
 
-White text with black shadow (invert if needed for game), fade in and out, 1 second. Centre alignment after updating gtext.
-
-Subject | Platform - Game
-
-Example:
-
-Motion Steering - Gameplay | Aya Neo 2021 Pro - Split/Second
+Black text on white box with black box underneath, slightly shifted.
 
 Video Title: Subject - Game - Handheld Companion, example: Motion Steering - Split/Second - Handheld Companion
 
