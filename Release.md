@@ -11,6 +11,7 @@
 * Clean the solution
 * Delete the bin folder
 * Compile (build solution)
+* Rebuild Controller Service
 * Run the default and offline installer iss files
 
 ### Release
