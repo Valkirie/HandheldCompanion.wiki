@@ -3,14 +3,14 @@
 Handheld Companion is an open-source solution which provides gyroscope and accelerometer support to the AYA NEO 2020 and 2021 models through a virtual DualShock 4 controller. If the service is enabled, embedded controller will be cloaked to applications outside the whitelist. If the service is disabled, embedded controller will be uncloaked and virtual DualShock 4 controller disabled. Controller Service relies on ViGEmBus driver and ViGEmClient libraries as well as HidHide kernel-mode filter driver. Therefore, we strongly encourage you in donating to Nefarius via PayPal for continued maintenance and development.
 
 * **[[FAQ]]** - Frequently Asked Questions
-* [[Installation]] ![Downloads][![Download Latest](https://img.shields.io/github/downloads/Valkirie/HandheldCompanion/latest/total?style=flat-square&color=orange&label=Download%20Latest)](https://github.com/Valkirie/ControllerService/releases/latest)
+* [[Installation]] [![Download Latest] (https://img.shields.io/github/downloads/Valkirie/HandheldCompanion/latest/total?style=flat-square&color=orange&label=Download%20Latest)](https://github.com/Valkirie/ControllerService/releases/latest)
 * [[Settings]]
 * [Troubleshooting](https://github.com/Valkirie/ControllerService/wiki/FAQ)
 
 ## Community Resources
 
 * [Official Community Discord server](https://discord.gg/cKaZ5SX8kx) [![discord](https://img.shields.io/discord/717181357109018694?color=orange&label=discord&logo=discord&logoColor=white&style=flat-square)](https://discord.gg/T8RgDkBfxp)
-* [YoutTube Channel](https://www.youtube.com/channel/UCFLra6QVYJYeaWp2mGaq3Og)[![YouTube Channel](https://img.shields.io/youtube/channel/subscribers/UCFLra6QVYJYeaWp2mGaq3Og?style=flat-square&color=orange&label=YouTube%20Channel&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCFLra6QVYJYeaWp2mGaq3Og)
+* [YoutTube Channel](https://www.youtube.com/channel/UCFLra6QVYJYeaWp2mGaq3Og) [![YouTube Channel](https://img.shields.io/youtube/channel/subscribers/UCFLra6QVYJYeaWp2mGaq3Og?style=flat-square&color=orange&label=YouTube%20Channel&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCFLra6QVYJYeaWp2mGaq3Og)
 
 ## Guides
 Learn how to take advantage of Controller Service on all your favorite gaming platforms.
