@@ -3,13 +3,13 @@
 Handheld Companion is an open-source solution which provides gyroscope and accelerometer support to the AYA NEO 2020 and 2021 models through a virtual DualShock 4 controller. If the service is enabled, embedded controller will be cloaked to applications outside the whitelist. If the service is disabled, embedded controller will be uncloaked and virtual DualShock 4 controller disabled. Controller Service relies on ViGEmBus driver and ViGEmClient libraries as well as HidHide kernel-mode filter driver. Therefore, we strongly encourage you in donating to Nefarius via PayPal for continued maintenance and development.
 
 * **[[FAQ]]** - Frequently Asked Questions
-* [[Installation]] ![Downloads](https://img.shields.io/github/downloads/Valkirie/ControllerService/latest/total)
+* [[Installation]] ![Downloads](https://img.shields.io/github/downloads/Valkirie/ControllerService/latest/total?style=flat-square&color=orange&label=Download%20Latest)
 * [[Settings]]
 * [Troubleshooting](https://github.com/Valkirie/ControllerService/wiki/FAQ)
 
 ## Community Resources
 
-* [Official Community Discord server](https://discord.gg/cKaZ5SX8kx) ![Shield](https://img.shields.io/discord/717181357109018694)
+* [Official Community Discord server](https://discord.gg/cKaZ5SX8kx) [![discord](https://img.shields.io/discord/717181357109018694?color=orange&label=discord&logo=discord&logoColor=white&style=flat-square)](https://discord.gg/T8RgDkBfxp)
 * [[Game Replays]]
 
 ## Guides
