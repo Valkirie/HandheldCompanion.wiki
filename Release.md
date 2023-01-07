@@ -24,34 +24,37 @@
 
 Github release
 
-`## What's Changed`
+```
+## What's Changed
 
-`**Features**`
-`- Text`
+**Features**
+- Text
 
-`**Improvements**`
-`- Text`
+**Improvements**
+- Text
 
-`**Bugfixes**`
-`- Text`
+**Bugfixes**
+- Text
 
-`**Tickets closed**`
+**Tickets closed**
 
-`#1234`
+#1234
+```
 
 Discord
+```
+New release version 0.11.5.0. :partying_face: 
+https://github.com/Valkirie/ControllerService/releases/tag/bin-rc-0.10.1.0
 
-`New release version 0.11.5.0. :partying_face: `
-`https://github.com/Valkirie/ControllerService/releases/tag/bin-rc-0.10.1.0`
-
-`> **Features**`
-`> `
-`> - Text`
-`> `
-`> **Improvements**`
-`> `
-`> - Text`
-`> `
-`> **Bugfixes**`
-`> `
-`> - Text`
+> **Features**
+> 
+> - Text
+> 
+> **Improvements**
+> 
+> - Text
+> 
+> **Bugfixes**
+> 
+> - Text
+```
