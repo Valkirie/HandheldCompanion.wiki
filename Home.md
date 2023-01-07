@@ -9,7 +9,7 @@ Handheld Companion is an open-source solution which provides gyroscope and accel
 
 ## Community Resources
 
-* [Official Community Discord server](https://discord.gg/cKaZ5SX8kx) [![discord](https://img.shields.io/discord/1054321983166365726?color=orange&label=Discord&logo=discord&logoColor=white&style=flat-square)](https://discord.gg/znHuywFz5M)
+* [Official Community Discord server](https://discord.gg/znHuywFz5M) [![discord](https://img.shields.io/discord/1054321983166365726?color=orange&label=Discord&logo=discord&logoColor=white&style=flat-square)](https://discord.gg/znHuywFz5M)
 * [YoutTube Channel](https://www.youtube.com/channel/UCFLra6QVYJYeaWp2mGaq3Og) [![YouTube Channel](https://img.shields.io/youtube/channel/subscribers/UCFLra6QVYJYeaWp2mGaq3Og?style=flat-square&color=orange&label=YouTube%20Channel&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCFLra6QVYJYeaWp2mGaq3Og)
 
 ## Guides
