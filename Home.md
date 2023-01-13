@@ -23,3 +23,4 @@ Learn how to take advantage of Controller Service on all your favorite gaming pl
 * [[Xbox Live Gamepass]] - Setup motion control for Xbox Live Gamepass games
 * [[Connecting with JoyShockMapper]] - Setup Controller Service to work with JoyShockMapper for motion control and flick stick functionality
 * [[External USB IMU]]
+* [[Steam Deck]]
