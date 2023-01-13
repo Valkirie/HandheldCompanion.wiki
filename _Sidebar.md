@@ -18,6 +18,7 @@
 * [[Xbox Live Gamepass]] 💳 
 * [[Connecting with JoyShockMapper]] 🔗 
 * [[External USB IMU]] 🔌 
+* [[Steam Deck]] 
 
 
 **Development**
