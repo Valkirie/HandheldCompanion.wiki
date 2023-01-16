@@ -1,4 +1,4 @@
-Tips:
+Tips: For Version "0.14.10b"
 
 1. Non-steam games have steam closed. 
 
@@ -10,4 +10,6 @@ Tips:
 
 5. If you cannot switch what controller you are emulating (DS4/xbox) and see three controller options you need to (deploy/start) services in Handheld companion main menu (bottom left).
 
-6.  HC brings gyro aiming to virtually any game or software outside of steam, including native support over PS Now and PS Remote, support for DSU protocol on all emulators and any games using our Universal Motion Control (UMC), On the Steam Deck, make sure you have your Controller selected as motion source on the Settings menu. You may need to create a profile for the game you want to enable gyro (UMC). Open the game you want to play. Bring up "quick access menu" once you are in the game and select "create profile". Now you should have a profile for the game created and can enable Gyro for it. 
+6. Handheld companion "quick access menu" does not always work with "Fullscreen". If you cannot use HC "quick access menu" when playing a game, switch in-game settings to (fullscreen borderless or windowed). You can also pin "switch Fullscreen to windowed" into the quick access menu and force the change there.
+
+7.  HC brings gyro aiming to virtually any game or software outside of steam, including native support over PS Now and PS Remote, support for DSU protocol on all emulators and any games using our Universal Motion Control (UMC), On the Steam Deck, make sure you have your Controller selected as motion source on the Settings menu. You may need to create a profile for the game you want to enable gyro (UMC). Open the game you want to play. Bring up "quick access menu" once you are in the game and select "create profile". Now you should have a profile for the game created and can enable Gyro for it. 
