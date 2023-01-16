@@ -1,5 +1,7 @@
 Tips: For Version "0.14.10b"
 
+Warning!: changing resolution to 720p has been reported as "unstable" with the imported refresh rates through (CRU). To avoid this do not adjust the resolution, only the refresh rates.
+
 1. Non-steam games have steam closed. 
 
 2. For steam games have "HC" Closed and open "Steam" First, then open "HC". This should eliminate any double inputs.
