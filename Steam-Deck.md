@@ -1,4 +1,4 @@
-Tips: For Version "0.14.10b"
+Tips: For Version "0.14.2"
 
 Warning!: changing resolution to 720p has been reported as "unstable" with the imported refresh rates through (CRU). To avoid this do not adjust the resolution, only the refresh rates.
 
