@@ -27,7 +27,7 @@ https://github.com/Codeusa/Borderless-Gaming/releases/tag/9.5.6
 
 Mute's Hotkeys/keybinds: example 
 
-Top right backpaddle long press/hold (R4) = Desktop layout (mouse control) 
+Start button (long press/hold) = Desktop layout (mouse control) 
 
 Steam button + A = Display Action Center
 
