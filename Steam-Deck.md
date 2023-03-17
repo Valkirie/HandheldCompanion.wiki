@@ -6,7 +6,7 @@ Warning!: changing resolution to 720p has been reported as "unstable" with the i
 
 ★ For steam games have "HC" Closed and open "Steam" First, then open "HC". This should eliminate any double inputs.
 
-★ Mouse control - We will be using "Desktop mode" for mouse control. You will want to setup a hotkey/keybind for toggling on and off on the fly. Go to HC main menu > Hotkeys > desktop mode. Set the desired key or chord (combo keys) you desire to toggle mouse control on/off. Once setup & enabled you will have multiple options for mouse control (track pads/triggers/joysticks). Left joystick/track pad you can scroll with. Left track pad click/left trigger will be right mouse click. Right track pad/trigger will be left mouse click. Left joystick click will act as the Windows key. 
+★ Mouse control - We will be using "Desktop layout" for mouse control. You will want to setup a hotkey/keybind for toggling on and off on the fly. Go to HC main menu > Hotkeys > find desktop layout. Set the desired key or chord (combo keys) you desire to toggle mouse control on/off. Once setup & enabled you will have multiple options for mouse control (track pads/triggers/joysticks). Left joystick/track pad you can scroll with. Left track pad click/left trigger will be right mouse click. Right track pad/trigger will be left mouse click. Left joystick click will act as the Windows key. 
 
 I will list my personal keybinds at the very end as an example/guide. These can be changed to your personal preference.
 
