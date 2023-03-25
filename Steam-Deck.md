@@ -19,11 +19,10 @@ chiaki version 2.1 still works with HC currently.
 
 ★ If you cannot switch what controller you are emulating (DS4/xbox) and you can see three controller options you need to (deploy/start) services in Handheld companion main menu (bottom left). Now you should be able to switch the controllers. 
 
-★ Handheld companion "quick access menu" does not always work with "Fullscreen". If you cannot use HC "quick access menu" when playing a game, switch in-game settings to (fullscreen borderless or windowed). You can also pin "switch Fullscreen to windowed" into the quick access menu and force the change there. Another recommend tool for forcing any game to have fullscreen borderless is "Bordless-Gaming". (Link below)
+★ Handheld companion "quick access menu" does not always work with "Fullscreen". If you cannot use HC "quick access menu" when playing a game, switch in-game settings to (fullscreen borderless or windowed). You can also pin "switch Fullscreen to windowed" into the quick access menu and force the change there. Some other recommend tools for forcing any game to have fullscreen borderless is Lossless Scaling, Bordless-Gaming and Magpie. 
 
-https://github.com/Codeusa/Borderless-Gaming/releases/tag/9.5.6
 
-★ HC brings gyro aiming to virtually any game or software outside of steam, including native support over PS Now and PS Remote, support for DSU protocol on all emulators and any games using our Universal Motion Control (UMC), On the Steam Deck, make sure you have your Controller selected as motion source on the Settings menu. You may need to create a profile for the game you want to enable gyro (UMC). Open the game you want to play. Bring up "quick access menu" once you are in the game and select "create profile". Now you should have a profile for the game created and can enable Gyro for it. 
+★ HC brings gyro aiming to virtually any game or software outside of steam, including native support over PS Now and PS Remote, support for DSU protocol on all emulators and any games using our Universal Motion Control (UMC), On the Steam Deck, make sure you have your sensor selected as Controller for motion source on the Settings menu. You may need to create a profile for the game you want to enable gyro (UMC). Open the game you want to play. Bring up "quick access menu" once you are in the game and select "create profile". Now you should have a profile for the game created and can enable Gyro for it/setup hotkey activation (L2).
 
 Mute's Hotkeys/keybinds: example 
 
