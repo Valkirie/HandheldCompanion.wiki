@@ -16,6 +16,7 @@
 * [[Playing on Yuzu]] 🍋  
 * [[Playing on Cemu]] 🎮 
 * [[Xbox Live Gamepass]] 💳 
+* [[PlayStation Remote Play with Chiaki]] 🎮 
 * [[Connecting with JoyShockMapper]] 🔗 
 * [[External USB IMU]] 🔌 
 
