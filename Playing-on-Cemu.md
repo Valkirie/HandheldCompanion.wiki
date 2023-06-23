@@ -5,7 +5,6 @@ Below instructions are to enable the usage of the Handheld Companion within Cemu
 - Cemu is installed. Website: [[https://cemu.info/]]
 
 ## Configuration:
-
 - Open the Cemu application.
 - From the Cemu menu bar, select **Options**, **Input Settings**.
 - On the **Input Settings** window, select your preferred Controller number tab, usually 1.
