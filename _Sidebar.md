@@ -22,7 +22,7 @@
 
 **Devices**
 * [[Steam Deck]] 
-
+* [[Rog Ally]]
 
 **Development**
 * [[Video Format]] 🎥 
