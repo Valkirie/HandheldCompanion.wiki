@@ -27,4 +27,4 @@ Learn how to take advantage of Controller Service on all your favorite gaming pl
 
 ## Devices
 * [[Steam Deck]]
-* [[Rog Ally]]
+* [[ROG Ally]]
