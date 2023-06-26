@@ -77,4 +77,5 @@ In case of doubt, try all.
 
 ## Mouse cursor appears on desktop but not in game
 Some games expect a hid mouse to be connected in order to show a cursor. Install HP virtual mouse driver found here: [Download](https://drive.google.com/file/u/0/d/1vspI0E4H1pKJtfIPtcAw-EYV5oINolqE/view?pli=1)
+
 [Information](https://h30434.www3.hp.com/t5/Software-Archive-Read-Only/No-mouse-pointer-RGS-7-3-2-on-Windows10-64bit/td-p/6063958)
