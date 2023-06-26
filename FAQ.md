@@ -13,6 +13,7 @@ Troubleshooting:
 - [I uninstalled Handheld Companion from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-handheld-companion-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
 - [Double input effects within Steam](#double-input-effects-within-steam)
 - [Regular controls work in game but universal motion control does not](#regular-controls-work-in-game-but-universal-motion-control-umc-does-not)
+- [I can't see my cursor in game](https://drive.google.com/u/0/uc?id=1vspI0E4H1pKJtfIPtcAw-EYV5oINolqE&export=download)
 
 # Common questions
 ## What is Handheld Companion?
