@@ -25,7 +25,14 @@ It's possible to use both these apps at the same time. keep the following in min
 <br>
 
 ## Using Handheld Companion, Armory Crate, and Steam (Steam Input) at the same time
-This is asking for problems like double inputs, incorrect mappings, unresponsive buttons, etc. All 3 applications access and modify the gamepad. You should instead decide which 1 (maybe 2) application(s) you want to use for gamepad remapping and turn it off in the other(s).
+**This is asking for problems** like double inputs, incorrect mappings, unresponsive buttons, etc. All 3 applications access and modify the gamepad. You should instead decide which 1 (maybe 2) application(s) you want to use for gamepad remapping and turn it off in the other(s).
+
+## Desktop Layout overrides all other mappings
+**When Desktop Layout is turned on in the main Controller menu, it will override all other mappings.** In order to regain mappings for individual profiles/applications, turn off Desktop Layout.
+
+## Mapping multiple gamepad buttons to a hotkey
+**Handheld Companion does not support holding one button, and then pressing another button in terms of a hotkey.** There is only 1) press a single button or 2) press multiple buttons at the same time
+
 ***
 
 # Known Issues
@@ -41,5 +48,6 @@ This is currently being investigated. There is no ETA yet.
 ## Handheld Companion stops working after waking from sleep mode
 This is a known issue and is being investigated. There is no ETA yet. For now, exiting and reloading HC resolves the issue.
 
-## 
+## Using QuickTools minimizes a game or application
+**Put your game or application into Windowed or Windowed Fullscreen.** QuickTools mostly won't work with an Exclusive Fullscreen game or app.
 
