@@ -1,4 +1,4 @@
-For Playstation remote play, you have two choices. Chiaki- an open-source implementation of the PlayStation remote play client or the official remote play client. Both approaches pitfalls, therefore please read the guide to make choose what's best for yourself.  
+For Playstation remote play, you have two choices. Chiaki- an open-source implementation of the PlayStation remote play client or the official remote play client. Both approaches have pitfalls. So, please read the guide to choose what works best for you.  
 
 ## Setting up Handheld Companion (HC)
 
@@ -17,6 +17,8 @@ For Playstation remote play, you have two choices. Chiaki- an open-source implem
 
 
 ## Setting up Chiaki
+
+For Windows handhelds, you can either use the official [Chiaki release](https://sr.ht/~thestr4ng3r/chiaki/) or the [QT6 Fork](https://github.com/nlz242/chiaki-qt6). The official release does not support the touchpad on the DS4 controller, while the fork does. Again the choice is up to you. 
 
 The official guide for setting up Chiaki is still valid for the recommended fork. Follow the steps below to set up Chiaki for remote play: https://sr.ht/~thestr4ng3r/chiaki/#obtaining-your-psn-accountid
 
