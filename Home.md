@@ -21,7 +21,7 @@ Learn how to take advantage of Controller Service on all your favorite gaming pl
 * [[Playing on Yuzu]] - Setup gyroscope and accelerometer support on Yuzu
 * [[Playing on Cemu]] - Setup gyroscope and accelerometer support on Cemu
 * [[Xbox Live Gamepass]] - Setup motion control for Xbox Live Gamepass games
-* [[PlayStation Remote Play with Chiaki]] - Setup Chiaki for Playstation Remote Play
+* [[PlayStation Remote Play]] - Setup Chiaki or the official app for Playstation Remote Play
 * [[Connecting with JoyShockMapper]] - Setup Controller Service to work with JoyShockMapper for motion control and flick stick functionality
 * [[External USB IMU]]
 
