@@ -11,7 +11,7 @@ Virtualization-Based Security (VBS) also known as Core Isolation, is a Windows f
 
 1. **Open System Information.** Search for "system information" in Windows search.
 
-<img src="https://cdn.mos.cms.futurecdn.net/EMqkEziBRWFTyRZXmyvaJG-970-80.png.webp" width=40% height=40%>
+<img src="https://cdn.mos.cms.futurecdn.net/EMqkEziBRWFTyRZXmyvaJG-970-80.png.webp">
 <br>
 <br>
 
