@@ -13,7 +13,7 @@ Troubleshooting:
 - [I uninstalled Handheld Companion from my system but now may Ayaneo's controller no longer works!](#i-uninstalled-handheld-companion-from-my-system-but-now-may-ayaneos-controller-no-longer-works)
 - [Double input effects within Steam](#double-input-effects-within-steam)
 - [Regular controls work in game but universal motion control does not](#regular-controls-work-in-game-but-universal-motion-control-umc-does-not)
-- [I can't see my cursor in game - install HP Virtual Mouse](https://drive.google.com/file/u/0/d/1vspI0E4H1pKJtfIPtcAw-EYV5oINolqE/view?pli=1)
+- [I can't see my cursor in game - install HP Virtual Mouse](#mouse-cursor-appears)
 
 # Common questions
 ## What is Handheld Companion?
@@ -74,3 +74,5 @@ Does work: "C:\Games\Windows\Ghostrunner\Ghostrunner\Binaries\Win64\Ghostrunner-
 It's possible to check which executable is actually running throught Taskmanager -> Processes tab -> Background Processes list, looks for your game name.
 
 In case of doubt, try all.
+
+## Mouse cursor appears on desktop but not in game. Some games expect a hid mouse to be connected in order to show a cursor. Install HP Virtual Mouse Drive found here: https://drive.google.com/file/u/0/d/1vspI0E4H1pKJtfIPtcAw-EYV5oINolqE/view?pli=1
