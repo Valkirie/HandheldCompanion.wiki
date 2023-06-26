@@ -46,7 +46,7 @@ Virtualization-Based Security (VBS) also known as Core Isolation, is a Windows f
 <br>
 <br>
 
-4. **Check System Information again.** Confirm that Virtualization-based security shows "Not Enabled". If you are, then you are done.
+4. **Check System Information again.** Confirm that Virtualization-based security shows "Not Enabled". If it does, then you are done.
 
 <img src="https://cdn.mos.cms.futurecdn.net/A7vFXrtvwqeYhfuabS9nmH-970-80.png.webp" width=60% height=60%>
 <br>
