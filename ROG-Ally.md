@@ -21,8 +21,8 @@ It's possible to use both these apps at the same time. Keep the following in min
 
 ## Make sure Handheld Companion is loaded first before games
 **Handheld Companion must be started up, and the controller service started first**, before games are started. This is because if a game starts before HC, it can see and grab the physical controller, and not HC's virtual controller. This can cause problems with double inputs.
-<br>
-<br>
+
+**NB:** An update is about to fix this issue.
 
 ## Using Handheld Companion, Armoury Crate, and Steam (Steam Input) at the same time
 **This is asking for problems** like double inputs, incorrect mappings, unresponsive buttons, etc. All 3 applications access and modify the gamepad. You should instead decide which 1 (maybe 2) application(s) you want to use for gamepad remapping and turn it off in the other(s).
@@ -36,7 +36,6 @@ It's possible to use both these apps at the same time. Keep the following in min
 ***
 
 # Known Issues
-<br>
 Below is a list of known issues related to Handheld Companion on the ASUS ROG Ally.
 
 ## Handheld Companion does not support LED and fan control on the ROG Ally as of yet.
@@ -50,4 +49,3 @@ This is a known issue and is being investigated. There is no ETA yet. For now, e
 
 ## Using QuickTools minimizes a game or application
 **Put your game or application into Windowed or Windowed Fullscreen.** QuickTools mostly won't work with an Exclusive Fullscreen game or app.
-
