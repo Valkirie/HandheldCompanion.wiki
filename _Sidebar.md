@@ -19,6 +19,7 @@
 * [[PlayStation Remote Play]] 🎮 
 * [[Connecting with JoyShockMapper]] 🔗 
 * [[External USB IMU]] 🔌 
+* [[Disable VBS / Core Isolation]] 🔳
 
 **Devices**
 * [[Steam Deck]] 
