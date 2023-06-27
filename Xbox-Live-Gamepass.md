@@ -1,14 +1,19 @@
-This guide explains how to create a profile for Xbox Live Gamepass games.
+**This guide explains how to create a profile for Xbox Live Gamepass games.**
 
-* Navigate to the Profile page from the menu on the left side
-* At the top, click the "+ Create a new profile" button.
-* Navigate to the desired game installation folder, set the file type selection filter to .xml (bottom right of window dialogue). Select Appmanifest.xml. A new profile will be created.
+## Using Quicktools (while your game is running)
+- Summon Quicktools menu either using a hotkey or by right clicking on HC tray icon.
+- Navigate to the Profile page and tick per-game profile.
 
-Microsoft enforce super strong securities to its gamepass folders. Therefore it's not even possible to get read access to executable files there.
+![image](https://github.com/Valkirie/HandheldCompanion/assets/934757/5498828c-5329-4d7e-9b51-7aa5168af26b)
 
-Known issues:
+## Using main window
+* Navigate to the Profile page from the navigation menu.
+* At the top, click on "Create a new profile" button.
+* Navigate to the desired game installation folder (commonly C:\Program Files\WindowsApps\).
+* Set the filter to UWP manifest (AppxManifest.xml).
+* Pick your game manifest.
 
-Appmanifest points to a launcher rather than the game executable. This can be seen in the profile path. Possible solutions:
-* Edit the default profile.
-* Manually create a profile and drop it in the following folder user/MyDocuments/handheldcompanion/profiles. This way it's possible to point to any desired file.
+![image](https://github.com/Valkirie/HandheldCompanion/assets/934757/f1499a48-4909-4840-86b2-4c5ae35d1ed3)
 
+## Known issues
+Microsoft enforce super strong securities to its gamepass folders. Therefore it's usually not possible to target the actual game executable nor deploy files inside the game folder, thus preventing from using the Extented Compatibility profile option.
