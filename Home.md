@@ -24,6 +24,7 @@ Learn how to take advantage of Controller Service on all your favorite gaming pl
 * [[PlayStation Remote Play]] - Setup Chiaki or the official app for Playstation Remote Play
 * [[Connecting with JoyShockMapper]] - Setup Controller Service to work with JoyShockMapper for motion control and flick stick functionality
 * [[External USB IMU]]
+* [[Disable Virtualization Based Security]] - Disable Virtualization-Based Security/Core Isolation for ~15-20% performance increase
 
 ## Devices
 * [[Steam Deck]]
