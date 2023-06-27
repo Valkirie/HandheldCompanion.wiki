@@ -49,3 +49,5 @@ This is a known issue and is being investigated. There is no ETA yet. For now, e
 
 ## Using QuickTools minimizes a game or application
 **Put your game or application into Windowed or Windowed Fullscreen.** QuickTools mostly won't work with an Exclusive Fullscreen game or app.
+
+External info: https://rogallylife.com/2023/06/26/handheld-companion-rog-ally-guide
