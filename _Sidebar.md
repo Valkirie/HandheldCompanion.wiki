@@ -19,7 +19,7 @@
 * [[PlayStation Remote Play]] 🎮 
 * [[Connecting with JoyShockMapper]] 🔗 
 * [[External USB IMU]] 🔌 
-* [[[Disable Virtualization Based Security]] 🔳
+* [[Disable Virtualization Based Security]] 🔳
 
 **Devices**
 * [[Steam Deck]] 
