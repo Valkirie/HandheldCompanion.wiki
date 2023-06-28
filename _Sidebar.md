@@ -24,6 +24,7 @@
 **Devices**
 * [[Steam Deck]] 
 * [[ROG Ally]]
+* [[GPD Devices]]
 
 **Development**
 * [[Video Format]] 🎥 
