@@ -35,6 +35,18 @@ UMC allow you to translate gyroscope inputs straight into joystick inputs (left 
 
 We recommend relying on Steam controller support whenever possible because of how efficient and configurable it is. We made UMC to make sure all games are covered, including Microsoft Store titles.
 
+## What if I just want to use Handheld Companion for AutoTDP and nothing else?
+
+First, go to the Controller menu on the left side and change the Connected option to Disconnected under the big picture of the Xbox or Playstation controller. Next, make sure you Stop and Remove the Controller service (bottom left corner of the main Controller menu). Finally, make sure your Controller (Xbox 360 for Windows) device under Input Devices says Connected and Hide (which means it is currently not hidden). This will make sure that Handheld companion is NOT creating a virtual controller for you, and that your physical controller is the only device being used for gamepad inputs.
+
+![](https://i.ibb.co/FJDMbc0/controllerservice.png)
+
+Finally, go to Profiles on the left menu. Choose the Default or a custom made profile for the specific application you're running, and scroll down to Power settings. Choose your desired TDP setting accordingly.
+
+
+***
+
+
 # Troubleshooting
 ## I can't get my application to receive regular button inputs
 Not all modern games natively support DS4 controllers. None of them natively support motion control. To address that issue, you have a few options.
