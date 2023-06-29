@@ -42,7 +42,7 @@ First, go to the **Controller** menu on the left side and change the **Connected
 
 ![](https://i.ibb.co/FJDMbc0/controllerservice.png)
 
-If you want this change to persist whenever you restart, scroll down the **Controller cloaking** section and turn **Hide controller on connect** to **Off**.
+If you want this change to persist whenever you restart, scroll down to the **Controller cloaking** section and turn **Hide controller on connect** to **Off**.
 
 ![](https://i.ibb.co/sv8j060/hcpersist.png)
 
