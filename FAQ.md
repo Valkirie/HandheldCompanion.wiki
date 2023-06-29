@@ -44,6 +44,7 @@ First, go to the Controller menu on the left side and change the Connected optio
 
 Finally, go to Profiles on the left menu. Choose the Default or a custom made profile for the specific application you're running, and scroll down to Power settings. Choose your desired TDP setting accordingly.
 
+![](https://i.ibb.co/s6LB5ts/hcprofiles.png)
 
 ***
 
