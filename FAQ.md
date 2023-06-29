@@ -6,7 +6,7 @@ Common questions:
 - [What is the best way to use my controller in games/emulators?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-the-best-way-to-use-my-controller-in-gamesemulators)
 - [What's Universal Motion Control / UMC](https://github.com/Valkirie/ControllerService/wiki/FAQ#whats-universal-motion-control)
 - [Should I always use UMC?](https://github.com/Valkirie/ControllerService/wiki/FAQ#should-i-always-use-umc)
-- [What if I only want HC for AutoTDP?](https://github.com/Valkirie/HandheldCompanion/wiki/FAQ#what-if-i-just-want-to-use-handheld-companion-for-autotdp-and-nothing-else)
+- [What if I only want HC for power/TDP settings?](https://github.com/Valkirie/HandheldCompanion/wiki/FAQ#what-if-i-just-want-to-use-handheld-companion-for-autotdp-and-nothing-else)
 
 Troubleshooting:
 - [I can't get my games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-application-to-receive-inputs)
@@ -36,7 +36,7 @@ UMC allow you to translate gyroscope inputs straight into joystick inputs (left 
 
 We recommend relying on Steam controller support whenever possible because of how efficient and configurable it is. We made UMC to make sure all games are covered, including Microsoft Store titles.
 
-## What if I just want to use Handheld Companion for AutoTDP and nothing else?
+## What if I just want to use Handheld Companion for power settings (TDP) and nothing else?
 
 First, go to the **Controller** menu on the left side and change the **Connected** option to **Disconnected** under the big picture of the Xbox or PlayStation controller. Next, make sure you **Stop** and **Remove** the Controller service (bottom left corner of the main Controller menu). Finally, make sure your **Controller (Xbox 360 for Windows)** device under Input Devices says **Connected** and **Hide** (which means it is currently not hidden). This will make sure that Handheld Companion is NOT creating a virtual controller for you, and that your physical controller is the only device being used for gamepad inputs.
 
