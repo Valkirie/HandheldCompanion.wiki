@@ -38,7 +38,7 @@ We recommend relying on Steam controller support whenever possible because of ho
 
 ## What if I just want to use Handheld Companion for AutoTDP and nothing else?
 
-First, go to the **Controller** menu on the left side and change the **Connected** option to **Disconnected** under the big picture of the Xbox or Playstation controller. Next, make sure you **Stop** and **Remove** the Controller service (bottom left corner of the main Controller menu). Finally, make sure your **Controller (Xbox 360 for Windows)** device under Input Devices says **Connected** and **Hide** (which means it is currently not hidden). This will make sure that Handheld companion is NOT creating a virtual controller for you, and that your physical controller is the only device being used for gamepad inputs.
+First, go to the **Controller** menu on the left side and change the **Connected** option to **Disconnected** under the big picture of the Xbox or PlayStation controller. Next, make sure you **Stop** and **Remove** the Controller service (bottom left corner of the main Controller menu). Finally, make sure your **Controller (Xbox 360 for Windows)** device under Input Devices says **Connected** and **Hide** (which means it is currently not hidden). This will make sure that Handheld Companion is NOT creating a virtual controller for you, and that your physical controller is the only device being used for gamepad inputs.
 
 ![](https://i.ibb.co/FJDMbc0/controllerservice.png)
 
