@@ -6,6 +6,7 @@ Common questions:
 - [What is the best way to use my controller in games/emulators?](https://github.com/Valkirie/ControllerService/wiki/FAQ#what-is-the-best-way-to-use-my-controller-in-gamesemulators)
 - [What's Universal Motion Control / UMC](https://github.com/Valkirie/ControllerService/wiki/FAQ#whats-universal-motion-control)
 - [Should I always use UMC?](https://github.com/Valkirie/ControllerService/wiki/FAQ#should-i-always-use-umc)
+- [What if I only want HC for AutoTDP?](https://github.com/Valkirie/HandheldCompanion/wiki/FAQ#what-if-i-just-want-to-use-handheld-companion-for-autotdp-and-nothing-else)
 
 Troubleshooting:
 - [I can't get my games to receive inputs](https://github.com/Valkirie/ControllerService/wiki/FAQ#i-cant-get-my-application-to-receive-inputs)
