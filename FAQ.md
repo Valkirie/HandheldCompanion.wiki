@@ -42,6 +42,10 @@ First, go to the **Controller** menu on the left side and change the **Connected
 
 ![](https://i.ibb.co/FJDMbc0/controllerservice.png)
 
+If you want this change to persist whenever you restart, scroll down the **Controller cloaking** section and turn **Hide controller on connect** to **Off**.
+
+![](https://i.ibb.co/sv8j060/hcpersist.png)
+
 Finally, go to **Profiles** on the left menu. Choose the Default or a custom made profile for the specific application you're running, and scroll down to Power settings. Choose your desired TDP setting accordingly.
 
 ![](https://i.ibb.co/s6LB5ts/hcprofiles.png)
