@@ -38,18 +38,15 @@ A new HC release, with a focus on bug fixes and controller connection improvemen
 
 Discord
 ```
-New release version 0.11.5.0. :partying_face: 
-https://github.com/Valkirie/ControllerService/releases/tag/bin-rc-0.10.1.0
+@everyone Handheld Companion version 0.16.2.3 is now available. 🥳 
 
-> **Features**
-> 
-> - Text
-> 
-> **Improvements**
-> 
-> - Text
-> 
-> **Bugfixes**
-> 
-> - Text
+https://github.com/Valkirie/HandheldCompanion/releases/tag/0.16.2.3
+
+## What's Changed
+
+**Improvements**
+- **Controller power cycle**, forces a restart of 
+
+**Bugfixes**
+- Fixed an issue 
 ```
