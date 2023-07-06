@@ -25,20 +25,15 @@
 Github release
 
 ```
+A new HC release, with a focus on bug fixes and controller connection improvements.
+
 ## What's Changed
 
-**Features**
-- Text
-
 **Improvements**
-- Text
+- **Improved something**, with better something.
 
 **Bugfixes**
-- Text
-
-**Tickets closed**
-
-#1234
+- Fixed an issue that would 
 ```
 
 Discord
