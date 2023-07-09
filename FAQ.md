@@ -78,6 +78,8 @@ Reinstall the Handheld Companion run the application as admin. Stop the service.
 If Xbox Extended Feature Support is checked on steam controller settings, uncheck it. (Xbox Extended Feature Support checkmarked and caused steam to load a driver at startup.  I uncheck that, it uninstalled the driver and now I no longer see the xbox360 controller in steam.)
 If it's not, click on windows, then type joy.cpl and make sure only one controller is visible.
 If only one controller is visible but steam still receive two inputs, restart the device.
+Other possible reason is that the "Desktop layout" is enabled. Disable (Available as a toggle in in QuickBar) it and try again.
+
 
 ## My guide button isn't summoning Steam
 TODO
