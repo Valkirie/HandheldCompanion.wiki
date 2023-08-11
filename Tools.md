@@ -1,5 +1,9 @@
 # MotherBoardInfo
 
+Developed by Valkyrie, opens a terminal, shows relavent system info and functions as a keylogger to determine special OEM key input.
+
+![image](https://github.com/Valkirie/HandheldCompanion/assets/14330834/aff8484e-237e-4123-8b98-def84f3db5ac)
+
 Note, if it opens briefly showing a stacktrace and then closes, most likely Windows has blocked all the DLLs and they need to be allowed individually.
 
 # HID Listener
