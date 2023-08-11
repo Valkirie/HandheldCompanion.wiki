@@ -1,4 +1,4 @@
-RWeverything
+Using the [RWEverything](http://rweverything.com/) tool for checking the Embedded Controller memory addresses and their values. 
 
 OneXPlayer 2 Turbo button activation with value "40" in the EC memory. Address is a combination of the first character in the left column, in this case E and the second character of the top row, in this case B.
 
