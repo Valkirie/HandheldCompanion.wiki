@@ -1,5 +1,5 @@
 RWeverything
 
-OneXPlayer 2 Turbo button activation with value "40" in the EC memory.
+OneXPlayer 2 Turbo button activation with value "40" in the EC memory. Address is a combination of the first character in the left column, in this case E and the second character of the top row, in this case B.
 
 ![image](https://github.com/Valkirie/HandheldCompanion/assets/14330834/422e0e8e-c86b-406a-b53e-205ea32bca3b)
