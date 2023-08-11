@@ -4,6 +4,12 @@ Note, if it opens briefly showing a stacktrace and then closes, most likely Wind
 
 # HID Listener
 
+# HID Report Inspector
+
+![Screenshot_2023-07-13_081948](https://github.com/Valkirie/HandheldCompanion/assets/14330834/12bbecee-1639-41e5-9086-051811ddbedb)
+
+[HID Report Inspector](https://github.com/Ryochan7/HidReportInspector)
+
 # PadTester
 
 # RWEverything
