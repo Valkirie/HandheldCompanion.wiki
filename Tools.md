@@ -16,6 +16,12 @@ Note, if it opens briefly showing a stacktrace and then closes, most likely Wind
 
 # PadTester
 
+# VSCView
+
+Application to check controller buttons, especially useful for PlayStation touchpad visualization. [Github VSCView](https://github.com/Nielk1/VSCView)
+
+![image](https://github.com/Valkirie/HandheldCompanion/assets/14330834/355fa995-66a3-498f-8937-5daa6f8dcf3e)
+
 # RWEverything
 
 Using the [RWEverything](http://rweverything.com/) tool for checking the Embedded Controller memory addresses and their values. 
