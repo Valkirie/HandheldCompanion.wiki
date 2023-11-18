@@ -24,6 +24,7 @@
 **Devices**
 * [[Steam Deck]] 
 * [[ROG Ally]]
+* [[Legion Go]]
 * [[GPD Devices]]
 
 **Development**
