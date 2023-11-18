@@ -28,5 +28,6 @@ Learn how to take advantage of Controller Service on all your favorite gaming pl
 
 ## Devices
 * [[Steam Deck]]
+* [[Legion Go]]
 * [[ROG Ally]]
 * [[GPD Devices]]
