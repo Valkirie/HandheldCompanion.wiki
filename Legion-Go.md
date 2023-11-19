@@ -6,7 +6,7 @@ Using Handheld Companion v. 0.19.0.2 (beta 4) or newer, you have the ability to 
 
 ## Basic configuration
 
-In order to avoid conflicts between software, you will need to open the Task Scheduler, disable the LSDaemon and reboot your device. Please note that every time you open Legion Space, this daemon will be both started automatically as well as re-enabled in the Task Scheduler so don't forget to disable it again:
+In order to avoid conflicts between software, you will need to open the Task Scheduler, disable the LSDaemon and reboot your device. Please note that every time you open LegionSpace, this daemon will be both started automatically as well as re-enabled in the Task Scheduler so don't forget to disable it again:
 
 ![disable_LSDaemon](https://i.imgur.com/Yare644.jpeg)
 
