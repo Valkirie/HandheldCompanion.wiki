@@ -24,6 +24,6 @@ The **Ambilight** option extracts the color information from the left and right 
 
  ![legionspace_settings](https://i.imgur.com/oopre3R.jpeg)
  
-Then click on profile and selecte the following settings:
+Then click on profile and select the following settings:
 
  ![legionspace_settings2](https://i.imgur.com/cDQrKTR.jpeg)
