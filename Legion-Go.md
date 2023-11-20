@@ -20,10 +20,10 @@ The **Solid** option allows you to set a fixed color for both controllers and ha
 
 The **Ambilight** option extracts the color information from the left and right edges of the device's screen and respectively uses that color for the LED illumination. 
 
-⚠️ In order for Handheld Companion to be able to control the LEDs of the device, you will need to open LegionSpace once and change the LED settings to the following (Remember that you need to disable the LSDaemon task again as well as kill the process that the LegionSpace will start or simply reboot):
+⚠️ In order for Handheld Companion to be able to control the LEDs of the device, you will need to open LegionSpace once and change the LED settings. You can use whichever light effect you want but the effect inside the profile needs to be Solid (Remember that you need to disable the LSDaemon task again as well as kill the process that the LegionSpace will start or simply reboot):
 
  ![legionspace_settings](https://i.imgur.com/oopre3R.jpeg)
  
-Then click on profile and select the following settings:
+Then click on profile and select Solid:
 
  ![legionspace_settings2](https://i.imgur.com/cDQrKTR.jpeg)
