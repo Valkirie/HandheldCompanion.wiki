@@ -1,0 +1,7 @@
+Development of HC is primarily done using Visual Studio 2022 Community Edition. It is highly recommended to develop on a handheld (preferably docked), but not strictly required.
+
+Visual Studio 2022 can be downloaded from the Microsoft website here: [Visual Studio 2022 Community](https://visualstudio.microsoft.com/vs/community/)
+
+During installation, choose the .NET Desktop Development option: 
+
+![afbeelding](https://github.com/Valkirie/HandheldCompanion/assets/14330834/624bf87b-b42b-4eca-8bc1-4694caf5b251)
