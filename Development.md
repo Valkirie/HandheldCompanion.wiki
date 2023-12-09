@@ -5,3 +5,5 @@ Visual Studio 2022 can be downloaded from the Microsoft website here: [Visual St
 During installation, choose the .NET Desktop Development option: 
 
 ![afbeelding](https://github.com/Valkirie/HandheldCompanion/assets/14330834/624bf87b-b42b-4eca-8bc1-4694caf5b251)
+
+Once the application has been built, Inno Setup is used to create an installer. [Inno Setup Download](https://jrsoftware.org/isdl.php)
