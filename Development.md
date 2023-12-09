@@ -11,4 +11,5 @@ Once the application has been built, Inno Setup is used to create an installer. 
 In case HC has not been already installed on this device, it's possible HidHide and or Vigem are missing. These can either be installed from the redist folder of the repo or from their respective GitHub release pages.
 
 [HidHide](https://github.com/nefarius/HidHide/releases)
-[Vigem](https://github.com/nefarius/HidHide/releases)
+
+[Vigem](https://github.com/nefarius/ViGEmBus/releases)
