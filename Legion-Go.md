@@ -1,8 +1,8 @@
 # Lenovo Legion Go
 
-### Supported since: HandheldCompanion v. 0.19.0.2 (beta 4)
+### Supported since: HandheldCompanion
 
-Using Handheld Companion v. 0.19.0.2 (beta 4) or newer, you have the ability to remap **all** the buttons of the Legion Go as well as properly configure the unit's gyroscope. The controllers' gyroscope is not yet supported as of version 0.19.0.3 (beta 5).
+Using Handheld Companion v. 0.19.0.2 (beta 4) or newer, you have the ability to remap **all** the buttons of the Legion Go as well as properly configure the unit's gyroscope.
 
 ## Basic configuration
 
@@ -27,3 +27,5 @@ The **Ambilight** option extracts the color information from the left and right 
 Then click on profile and select Solid:
 
  ![legionspace_settings2](https://i.imgur.com/cDQrKTR.jpeg)
+
+This is also a great guide: ![Legion Go Life](https://legiongolife.com/handheld-companion-on-the-legion-go-guide/)
