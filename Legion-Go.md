@@ -28,4 +28,4 @@ Then click on profile and select Solid:
 
  ![legionspace_settings2](https://i.imgur.com/cDQrKTR.jpeg)
 
-This is also a great guide: ![Legion Go Life](https://legiongolife.com/handheld-companion-on-the-legion-go-guide/)
+This is also a great guide: [Legion Go Life](https://legiongolife.com/handheld-companion-on-the-legion-go-guide/)
