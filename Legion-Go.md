@@ -44,7 +44,7 @@ This is an issue that is present even on Legion Space and it has to do with the 
 
 ## So what do I do until this update is released? I want to be able to use my device without it shutting down!
 
-Since Handheld Companion 0.19.1.8, a switch is provided in the quicktool menu that allows to set the fan to maximum on demand. This will effectively cool the device down and completely solve the shutdown issue at the expense of a bit of a higher fan noise:
+Since Handheld Companion 0.19.1.8, a switch is provided in the quicktools menu that allows to set the fan to maximum on demand. This will effectively cool the device down and completely solve the shutdown issue at the expense of a bit of a higher fan noise:
 
 ![fan_toggle](https://github.com/Valkirie/HandheldCompanion/assets/3597723/0c72bd94-1a02-4c4c-bc72-56c033440b09)
 
