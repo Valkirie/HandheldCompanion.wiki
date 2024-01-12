@@ -13,3 +13,28 @@ In case HC has not been already installed on this device, it's possible HidHide 
 [HidHide](https://github.com/nefarius/HidHide/releases)
 
 [Vigem](https://github.com/nefarius/ViGEmBus/releases)
+
+## Merging from Early Access to Public
+
+This is not great, but it is what it is. Basically, merge all commits from EA to Public, then do another commit with all the files overwritten.
+
+Possibility 1. 
+Steps to start merging through local main on your desktop.
+
+1. On GitHub, for public repo, create branch from Main
+1. In GitHub Desktop client, open the EA repo, main branch, change the primary remote repository to the public one
+1. Fetch the (new) remote, it should indicate the new commits in EA as push and the new changes in Public as pull, so say 300/20 currently
+1. Hit pull to start the whole merge conflict interaction...
+
+1. Once this is done, you can create branch from local Main and push that new branch to Github and merge with remote main
+1. Delete local main and pull it again from remote main
+
+Possibility 2.
+
+1. On your local EA main branch, make a branch, call it "EAMergeToPublic" or something
+1. In GitHub Desktop client, open the EA repo, main branch, change the primary remote repository to the public one
+1. Push the branch to my own fork on Github (as I do normally)
+1. Go to github and create a PR with the newly pushed branch (which is xxx ahead based on EA and xx behind based on public)
+1. In GitHub Desktop client, open the Public repo and check the pull requests
+1. In the local public repo, create a new branch and at the bottom of the UI, choose a branch to merge into it, choose the PR and start with merge conflicts... (or merge it into main locally)
+1. Push to public remote and merge/rebase there
