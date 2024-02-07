@@ -13,7 +13,7 @@ Handheld Companion is an open-source solution which provides gyroscope and accel
 * [YoutTube Channel](https://www.youtube.com/channel/UCFLra6QVYJYeaWp2mGaq3Og) [![YouTube Channel](https://img.shields.io/youtube/channel/subscribers/UCFLra6QVYJYeaWp2mGaq3Og?style=flat-square&color=orange&label=YouTube%20Channel&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCFLra6QVYJYeaWp2mGaq3Og)
 
 ## Guides
-Learn how to take advantage of Controller Service on all your favorite gaming platforms.
+Learn how to take advantage of Handheld Companion on all your favorite gaming platforms.
 
 * [[Playing on PC]] - Setup gyroscope control for PC game i.e. not through a platform/store.
 * [[Playing on Steam]] - Setup gyroscope control on Steam
@@ -22,7 +22,6 @@ Learn how to take advantage of Controller Service on all your favorite gaming pl
 * [[Playing on Cemu]] - Setup gyroscope and accelerometer support on Cemu
 * [[Xbox Live Gamepass]] - Setup motion control for Xbox Live Gamepass games
 * [[PlayStation Remote Play]] - Setup Chiaki or the official app for Playstation Remote Play
-* [[Connecting with JoyShockMapper]] - Setup Controller Service to work with JoyShockMapper for motion control and flick stick functionality
 * [[External USB IMU]]
 * [[Disable Virtualization Based Security]] - Disable Virtualization-Based Security/Core Isolation for ~15-20% performance increase
 
