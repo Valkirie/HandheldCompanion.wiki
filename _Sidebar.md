@@ -17,7 +17,6 @@
 * [[Playing on Cemu]] 🎮 
 * [[Xbox Live Gamepass]] 💳 
 * [[PlayStation Remote Play]] 🎮 
-* [[Connecting with JoyShockMapper]] 🔗 
 * [[External USB IMU]] 🔌 
 * [[Disable Virtualization Based Security]] 🔳
 
