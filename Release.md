@@ -38,15 +38,18 @@ A new HC release, with a focus on bug fixes and controller connection improvemen
 
 Discord
 ```
-@everyone Handheld Companion version 0.16.2.3 is now available. 🥳 
+Hey @everyone a new public HC release, version 0.20.3.0.  Some awesome new features, new device support and tons of bug fixes! 🥳 
 
-https://github.com/Valkirie/HandheldCompanion/releases/tag/0.16.2.3
+Update from within the app on the settings page or download it here: https://github.com/Valkirie/HandheldCompanion/releases/tag/0.20.3.0
+ 
+### What's Changed
 
-## What's Changed
+Notes, if any
 
 **Improvements**
-- **Controller power cycle**, forces a restart of 
+- **Implemented new feature**, description
+- **Improved something**, description
 
 **Bugfixes**
-- Fixed an issue 
+- Fixed an issue with 
 ```
