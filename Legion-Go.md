@@ -40,9 +40,13 @@ Well... It's not! HandHeld Companion will take over control of the TDP settings 
 
 ## So if that's the case, why is my device shutting down on heavy load?
 
+**UPDATE**: Since LegionSpace update 1.0.2.7 and HC 0.20.x, the fan curves can now be adjusted directly through HC.
+
 This is an issue that is present even on Legion Space and it has to do with the fan curves not being properly set up. It might have become more apparent now because of the STAMP TDP mode, but it has been there since the beggining. Lenovo said that they are aware of this and it will be addressed with an update, in the first quarter of the new year by providing custom fan curve settings.
 
 ## So what do I do until this update is released? I want to be able to use my device without it shutting down!
+
+**UPDATE**: Since LegionSpace update 1.0.2.7 and HC 0.20.x, this toggle is absolete since the the fan curves can now be adjusted directly through HC.
 
 Since Handheld Companion 0.19.1.8, a switch is provided in the quicktools menu, under the Device tab, that allows to set the fan to maximum on demand. This will effectively cool the device down and completely solve the shutdown issue:
 
