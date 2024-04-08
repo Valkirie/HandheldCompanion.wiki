@@ -33,7 +33,7 @@ Possibility 2.
 
 1. On your local EA main branch, make a branch, call it "EAMergeToPublic" or something
 1. In GitHub Desktop client, open the EA repo, main branch, change the primary remote repository to the public one
-1. Push the branch to my own fork on Github (as I do normally)
+1. Push the new "EAMergeToPublic" branch to my own fork on Github (as I do normally)
 1. Go to github and create a PR with the newly pushed branch (which is xxx ahead based on EA and xx behind based on public)
 1. In GitHub Desktop client, open the Public repo and check the pull requests
 1. In the local public repo, create a new branch and at the bottom of the UI, choose a branch to merge into it, choose the PR and start with merge conflicts... (or merge it into main locally)
