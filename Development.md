@@ -40,5 +40,5 @@ Before starting, make sure:
 1. Go to github and create a PR with the newly pushed branch (which is xxx ahead based on EA and xx behind based on public)
 1. In GitHub Desktop client, change back the primary remote repository to the EA one.
 1. In GitHub Desktop client, open the Public repo and check the pull requests
-1. In the local public repo, be sure to have "main" brance selected, create a new branch and at the bottom of the UI, choose a branch to merge into it, choose the PR, rebase and start with rebase conflicts... (accept everything from the new EAMergeToPublic branch)
+1. In the local public repo, create a new branch and at the bottom of the UI, choose a branch to merge into it, choose the PR, rebase and start with rebase conflicts... (accept everything from the new EAMergeToPublic branch)
 1. Push to public remote and merge/rebase there
