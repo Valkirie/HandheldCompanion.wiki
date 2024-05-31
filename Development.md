@@ -31,6 +31,9 @@ Steps to start merging through local main on your desktop.
 
 Possibility 2.
 
+Before starting, make sure: 
+- There are no left over branches on your public repo with names like MoveEAToPublic and that Github Desktop client initial remote repo is set to the right one.
+
 1. On your local EA main branch, make a branch, call it "EAMergeToPublic" or something
 1. In GitHub Desktop client, open the EA repo, main branch, change the primary remote repository to the public one
 1. Push the new "EAMergeToPublic" branch to my own fork on Github (as I do normally)
