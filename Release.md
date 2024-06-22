@@ -1,7 +1,6 @@
 ### Update version number
 
-* Update ControllerService.iss line ~382 and ControllerService-offline line ~244 version number and configuration type (release or debug)
-* Update ControllerService/AssemblyInfo1.cs
+* Update HandheldCompanion.iss line ~29 version number and line ~35 configuration type (release or debug) if applicable
 * Update HandheldCompanion/HandheldCompanion.csproj
 * Commit/Push etc
 
@@ -11,8 +10,7 @@
 * Clean the solution
 * Delete the bin folder
 * Compile (build solution)
-* Rebuild Controller Service
-* Run the default and offline installer iss files
+* Run the installer iss files
 
 ### Release
 
