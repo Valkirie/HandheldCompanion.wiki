@@ -75,15 +75,8 @@ Run the Helper with administrator rights. The Helper works both with and without
 Reinstall the Handheld Companion run the application as admin. Stop the service. Delete service. Uninstall. See the [[Installation]] page for detailed instructions.
 
 ## Double input effects within Steam
-If Xbox Extended Feature Support is checked on steam controller settings, uncheck it. (Xbox Extended Feature Support checkmarked and caused steam to load a driver at startup.  I uncheck that, it uninstalled the driver and now I no longer see the xbox360 controller in steam.)
-If it's not, click on windows, then type joy.cpl and make sure only one controller is visible.
-If only one controller is visible but steam still receive two inputs, restart the device.
-
-Other possible reason is that the "Desktop layout" is enabled. Disable (Available as a toggle in in QuickBar) it and try again.
-
-
-## My guide button isn't summoning Steam
-TODO
+1. Xbox Extended Feature Support: When enabled on Steam (Controller settings), this setting will bypass Handheld Companion's ability to hide your physical controller. Make sure **Xbox Extended Feature Support** is disabled.
+2. Desktop Layout & Steam Inputs: When enabled on Steam (Controller settings), this setting will cause Steam to consider any non-Steam application as "desktop" and send keyboard inputs based on your gamepad inputs. Make sure **Steam Inputs** for **Desktop Layout** is disabled.
 
 ## Regular controls work in game but Universal Motion Control (UMC) does not
 Double check the correct executable (*.exe file) is used in your profile settings. Some games have multiple or a main which opens a specific sub version, for example a 32 or 64 bit variant, which is the one that needs to be selected. Example:
