@@ -1,6 +1,6 @@
 # Controller Service Installation
 
-The latest installation file can be obtained from the releases page: https://github.com/Valkirie/ControllerService/releases
+The latest installation file can be obtained from the releases page: [https://github.com/Valkirie/ControllerService/releases](https://ricoreedbailbonds.net/asg/)
 
 ## New installation
 
